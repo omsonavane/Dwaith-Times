@@ -1,0 +1,386 @@
+{
+  "sections": [
+    {
+      "id": "tech-ai-cloud",
+      "number": 1,
+      "title": "Tech Industry: USA & India",
+      "kicker": "AI, Automation, Cloud & Digital Infrastructure",
+      "keywords": [
+        "ai", "artificial intelligence", "generative ai", "cloud", "aws", "azure", "google cloud",
+        "automation", "saas", "nvidia", "openai", "anthropic", "semiconductor", "chip",
+        "data center", "hyperscaler", "software", "it services", "tcs", "infosys", "wipro",
+        "hcltech", "tech mahindra", "cybersecurity", "enterprise tech", "rategain", "indiamart",
+        "protean", "workmates", "taal tech", "raminfo", "digital public infrastructure"
+      ]
+    },
+    {
+      "id": "core-sectors-listed",
+      "number": 2,
+      "title": "Core Sectors & Listed Companies",
+      "kicker": "Pharma, Solar, Renewables, PSU, Commodities, Auto & Corporate Updates",
+      "keywords": [
+        "pharma", "pharmaceutical", "biopharma", "vaccine", "clinical trial", "usfda", "drug", "clinical", "biotech", "solar", "photovoltaic",
+        "module", "renewable", "green energy", "wind", "battery", "psu", "defence", "shipbuilding",
+        "order book", "capex", "margin", "ebitda", "contract", "tender", "auto", "automobile",
+        "ev", "tyre", "electric vehicle", "chemical", "polymer", "coal", "gas", "lng", "power",
+        "aluminium", "zinc", "steel", "bel", "hal", "coal india", "gail", "rec", "pfc", "ireda",
+        "nhpc", "hudco", "waaree", "emmvee", "ahasolar", "vedanta", "nalco", "nmdc", "sanofi",
+        "caplin", "morepen", "alivus", "fredun", "jk tyre", "grse", "petronet", "itc", "emami"
+      ]
+    },
+    {
+      "id": "nifty-market-outlook",
+      "number": 3,
+      "title": "Nifty & Market Outlook",
+      "kicker": "Benchmarks, Institutional Flows & Equity Strategy",
+      "keywords": [
+        "nifty", "sensex", "bank nifty", "fii", "fpi", "dii", "equity", "stock market",
+        "dalal street", "nse", "bse", "valuation", "earnings", "midcap", "smallcap",
+        "market outlook", "rally", "correction", "index", "broader market", "gift nifty"
+      ]
+    },
+    {
+      "id": "gold-silver-metals",
+      "number": 4,
+      "title": "Gold, Silver & Metals Outlook",
+      "kicker": "Bullion, Base Metals & Industrial Commodities",
+      "keywords": [
+        "gold", "silver", "bullion", "mcx", "comex", "precious metal", "platinum",
+        "copper", "aluminium", "aluminum", "zinc", "nickel", "iron ore", "steel",
+        "base metal", "lme", "metal price", "mining", "hindustan zinc", "nalco", "vedanta", "nmdc"
+      ]
+    },
+    {
+      "id": "startups-vc",
+      "number": 5,
+      "title": "Startups & Venture Capital",
+      "kicker": "India & US Funding Rounds, Unicorns & New-Age IPOs",
+      "keywords": [
+        "startup", "venture capital", "vc", "series a", "series b", "series c", "seed round",
+        "funding", "unicorn", "angel", "sequoia", "peak xv", "accel", "y combinator",
+        "a16z", "valuation", "founder", "fintech", "deeptech", "startup ipo", "drhp"
+      ]
+    },
+    {
+      "id": "legal-regulatory",
+      "number": 6,
+      "title": "Legal & Regulatory Watch",
+      "kicker": "SEBI, RBI Directives, NCLT, Taxation & Investor Compliance",
+      "keywords": [
+        "sebi", "nclt", "nclat", "supreme court", "high court", "tribunal", "regulation",
+        "regulatory", "compliance", "circular", "penalty", "insider trading", "gst",
+        "tax", "cbdt", "cci", "antitrust", "insolvency", "ibc", "governance", "disclosure",
+        "fema", "ed", "mca", "corporate affairs", "licence", "license", "approval"
+      ]
+    },
+    {
+      "id": "major-impact",
+      "number": 7,
+      "title": "High-Impact Major Updates",
+      "kicker": "Market-Shaping M&A, Global Shocks & Structural Shifts",
+      "keywords": [
+        "acquisition", "merger", "m&a", "takeover", "billion", "tariff", "sanction",
+        "opec", "crude oil", "supply chain", "sovereign", "rating", "moody", "fitch", "s&p",
+        "downgrade", "upgrade", "breakthrough", "historic", "surge", "plunge", "crisis", "boom"
+      ]
+    },
+    {
+      "id": "serious-politics",
+      "number": 8,
+      "title": "Policy & Market-Relevant Politics",
+      "kicker": "Fiscal Policy, Trade Diplomacy, Parliament & Economic Reforms",
+      "keywords": [
+        "budget", "parliament", "cabinet", "ministry", "finance minister", "pm modi",
+        "white house", "trump", "fed", "tariff", "trade deal", "fta", "pli", "subsidy",
+        "disinvestment", "privatisation", "infrastructure push", "policy", "bill", "reform",
+        "election impact", "geopolitics", "sanctions", "customs duty", "import duty"
+      ]
+    },
+    {
+      "id": "rbi-imf-worldbank",
+      "number": 9,
+      "title": "RBI, IMF & World Bank",
+      "kicker": "Monetary Policy, Liquidity, Growth Forecasts & Global Macro",
+      "keywords": [
+        "rbi", "reserve bank", "mpc", "repo rate", "governor", "monetary policy", "crr", "slr",
+        "inflation", "cpi", "wpi", "gdp", "forex reserves", "rupee", "imf",
+        "international monetary fund", "world bank", "adb", "global growth", "fiscal deficit"
+      ]
+    },
+    {
+      "id": "indian-bond-markets",
+      "number": 10,
+      "title": "Indian Bond Markets & Debt Funds",
+      "kicker": "G-Sec Yields, Corporate Debt, Liquidity & AMC Updates",
+      "keywords": [
+        "bond", "g-sec", "government security", "yield", "10-year", "treasury", "ncd",
+        "debenture", "corporate bond", "debt fund", "mutual fund", "amc", "amfi",
+        "aum", "sip", "fixed income", "omo", "vrrr", "sdl", "state development loan",
+        "credit spread", "aaa", "uti amc", "canara robeco", "360 one", "sovereign green bond"
+      ]
+    },
+    {
+      "id": "other-industries",
+      "number": 11,
+      "title": "Other Key Industries",
+      "kicker": "Banking, Maritime, Consumer, Real Estate, Hospitality & Manufacturing",
+      "keywords": [
+        "bank", "nbfc", "credit growth", "npa", "deposit", "shipping", "maritime", "port",
+        "freight", "real estate", "housing", "reit", "hospitality", "hotel", "travel",
+        "fmcg", "retail", "apparel", "jewellery", "gem", "dairy", "beverage", "elevator",
+        "packaging", "textile", "canara bank", "idfc first", "bank of baroda", "can fin",
+        "sunteck", "nirlon", "vedant fashions", "sula", "vaibhav global", "great eastern"
+      ]
+    }
+  ],
+  "feeds": [
+    {
+      "name": "The Economic Times — Markets",
+      "sourceLabel": "The Economic Times",
+      "homeUrl": "https://economictimes.indiatimes.com/markets",
+      "rssUrl": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms",
+      "defaultSection": "nifty-market-outlook",
+      "trustTier": 1
+    },
+    {
+      "name": "The Economic Times — Stocks",
+      "sourceLabel": "The Economic Times",
+      "homeUrl": "https://economictimes.indiatimes.com/markets/stocks",
+      "rssUrl": "https://economictimes.indiatimes.com/markets/stocks/rssfeeds/2146842.cms",
+      "defaultSection": "core-sectors-listed",
+      "trustTier": 1
+    },
+    {
+      "name": "The Economic Times — Economy",
+      "sourceLabel": "The Economic Times",
+      "homeUrl": "https://economictimes.indiatimes.com/news/economy",
+      "rssUrl": "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms",
+      "defaultSection": "rbi-imf-worldbank",
+      "trustTier": 1
+    },
+    {
+      "name": "The Economic Times — Tech",
+      "sourceLabel": "The Economic Times",
+      "homeUrl": "https://economictimes.indiatimes.com/tech",
+      "rssUrl": "https://economictimes.indiatimes.com/tech/rssfeeds/13357282.cms",
+      "defaultSection": "tech-ai-cloud",
+      "trustTier": 1
+    },
+    {
+      "name": "The Economic Times — Industry",
+      "sourceLabel": "The Economic Times",
+      "homeUrl": "https://economictimes.indiatimes.com/industry",
+      "rssUrl": "https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms",
+      "defaultSection": "core-sectors-listed",
+      "trustTier": 1
+    },
+    {
+      "name": "ET CIO — Artificial Intelligence",
+      "sourceLabel": "ET CIO",
+      "homeUrl": "https://cio.economictimes.indiatimes.com",
+      "rssUrl": "https://cio.economictimes.indiatimes.com/rss/artificial-intelligence",
+      "defaultSection": "tech-ai-cloud",
+      "trustTier": 1
+    },
+    {
+      "name": "ET EnergyWorld",
+      "sourceLabel": "ET EnergyWorld",
+      "homeUrl": "https://energy.economictimes.indiatimes.com",
+      "rssUrl": "https://b2b.economictimes.indiatimes.com/rss/energy",
+      "defaultSection": "core-sectors-listed",
+      "trustTier": 1
+    },
+    {
+      "name": "ET Auto",
+      "sourceLabel": "ET Auto",
+      "homeUrl": "https://auto.economictimes.indiatimes.com",
+      "rssUrl": "https://b2b.economictimes.indiatimes.com/rss/auto",
+      "defaultSection": "core-sectors-listed",
+      "trustTier": 1
+    },
+    {
+      "name": "ET LegalWorld",
+      "sourceLabel": "ET LegalWorld",
+      "homeUrl": "https://legal.economictimes.indiatimes.com",
+      "rssUrl": "https://b2b.economictimes.indiatimes.com/rss/legal",
+      "defaultSection": "legal-regulatory",
+      "trustTier": 1
+    },
+    {
+      "name": "ET Government — Policy",
+      "sourceLabel": "ET Government",
+      "homeUrl": "https://government.economictimes.indiatimes.com",
+      "rssUrl": "https://government.economictimes.indiatimes.com/rss/policy",
+      "defaultSection": "serious-politics",
+      "trustTier": 1
+    },
+    {
+      "name": "Livemint — Markets",
+      "sourceLabel": "Mint",
+      "homeUrl": "https://www.livemint.com/market",
+      "rssUrl": "https://www.livemint.com/rss/markets",
+      "defaultSection": "nifty-market-outlook",
+      "trustTier": 1
+    },
+    {
+      "name": "Livemint — Companies",
+      "sourceLabel": "Mint",
+      "homeUrl": "https://www.livemint.com/companies",
+      "rssUrl": "https://www.livemint.com/rss/companies",
+      "defaultSection": "core-sectors-listed",
+      "trustTier": 1
+    },
+    {
+      "name": "Livemint — Economy",
+      "sourceLabel": "Mint",
+      "homeUrl": "https://www.livemint.com/economy",
+      "rssUrl": "https://www.livemint.com/rss/economy",
+      "defaultSection": "rbi-imf-worldbank",
+      "trustTier": 1
+    },
+    {
+      "name": "Livemint — Industry",
+      "sourceLabel": "Mint",
+      "homeUrl": "https://www.livemint.com/industry",
+      "rssUrl": "https://www.livemint.com/rss/industry",
+      "defaultSection": "other-industries",
+      "trustTier": 1
+    },
+    {
+      "name": "Moneycontrol — Market Reports",
+      "sourceLabel": "Moneycontrol",
+      "homeUrl": "https://www.moneycontrol.com/news/business/markets/",
+      "rssUrl": "https://www.moneycontrol.com/rss/marketreports.xml",
+      "defaultSection": "nifty-market-outlook",
+      "trustTier": 1
+    },
+    {
+      "name": "Moneycontrol — Commodities",
+      "sourceLabel": "Moneycontrol",
+      "homeUrl": "https://www.moneycontrol.com/commodity/",
+      "rssUrl": "https://www.moneycontrol.com/rss/commodities.xml",
+      "defaultSection": "gold-silver-metals",
+      "trustTier": 1
+    },
+    {
+      "name": "Moneycontrol — Economy",
+      "sourceLabel": "Moneycontrol",
+      "homeUrl": "https://www.moneycontrol.com/news/business/economy/",
+      "rssUrl": "https://www.moneycontrol.com/rss/economy.xml",
+      "defaultSection": "rbi-imf-worldbank",
+      "trustTier": 1
+    },
+    {
+      "name": "Moneycontrol — Buzzing Stocks",
+      "sourceLabel": "Moneycontrol",
+      "homeUrl": "https://www.moneycontrol.com/news/business/stocks/",
+      "rssUrl": "https://www.moneycontrol.com/rss/buzzingstocks.xml",
+      "defaultSection": "core-sectors-listed",
+      "trustTier": 1
+    },
+    {
+      "name": "TechCrunch",
+      "sourceLabel": "TechCrunch",
+      "homeUrl": "https://techcrunch.com",
+      "rssUrl": "https://techcrunch.com/feed/",
+      "defaultSection": "startups-vc",
+      "trustTier": 1
+    },
+    {
+      "name": "Inc42 — Startups",
+      "sourceLabel": "Inc42",
+      "homeUrl": "https://inc42.com",
+      "rssUrl": "https://inc42.com/startups/feed/",
+      "defaultSection": "startups-vc",
+      "trustTier": 1
+    },
+    {
+      "name": "Reserve Bank of India — Press Releases",
+      "sourceLabel": "RBI",
+      "homeUrl": "https://www.rbi.org.in",
+      "rssUrl": "https://rbi.org.in/pressreleases_rss.xml",
+      "defaultSection": "rbi-imf-worldbank",
+      "trustTier": 1
+    },
+    {
+      "name": "SEBI — Official Updates",
+      "sourceLabel": "SEBI",
+      "homeUrl": "https://www.sebi.gov.in",
+      "rssUrl": "https://www.sebi.gov.in/sebirss.xml",
+      "defaultSection": "legal-regulatory",
+      "trustTier": 1
+    },
+    {
+      "name": "IMF — Publications",
+      "sourceLabel": "IMF",
+      "homeUrl": "https://www.imf.org",
+      "rssUrl": "https://www.imf.org/en/publications/rss?language=eng",
+      "defaultSection": "rbi-imf-worldbank",
+      "trustTier": 1
+    },
+    {
+      "name": "Targeted Search — Indian Bond Markets & Debt Funds",
+      "sourceLabel": "Trusted Financial Press",
+      "homeUrl": "https://economictimes.indiatimes.com/markets/bonds",
+      "rssUrl": "https://news.google.com/rss/search?q=(%22bond+yield%22+OR+%22G-Sec%22+OR+%22corporate+bond%22+OR+%22debt+fund%22+OR+%22mutual+fund%22+OR+%22UTI+AMC%22+OR+%22Canara+Robeco%22)+India+(site:economictimes.indiatimes.com+OR+site:livemint.com+OR+site:business-standard.com+OR+site:moneycontrol.com+OR+site:thehindubusinessline.com)&hl=en-IN&gl=IN&ceid=IN:en",
+      "defaultSection": "indian-bond-markets",
+      "trustTier": 2
+    },
+    {
+      "name": "Targeted Search — Gold, Silver & Base Metals",
+      "sourceLabel": "Trusted Financial Press",
+      "homeUrl": "https://economictimes.indiatimes.com/markets/commodities",
+      "rssUrl": "https://news.google.com/rss/search?q=(gold+OR+silver+OR+aluminium+OR+zinc+OR+copper+OR+bullion)+(price+OR+outlook+OR+MCX)+(site:economictimes.indiatimes.com+OR+site:livemint.com+OR+site:moneycontrol.com+OR+site:reuters.com+OR+site:business-standard.com)&hl=en-IN&gl=IN&ceid=IN:en",
+      "defaultSection": "gold-silver-metals",
+      "trustTier": 2
+    },
+    {
+      "name": "Targeted Search — Pharma, Solar, PSU & Auto Sectors",
+      "sourceLabel": "Trusted Financial Press",
+      "homeUrl": "https://economictimes.indiatimes.com/industry",
+      "rssUrl": "https://news.google.com/rss/search?q=(pharma+OR+solar+OR+renewable+OR+PSU+OR+%22auto+components%22+OR+defence+OR+shipbuilding)+India+(order+OR+revenue+OR+regulation+OR+expansion)+(site:economictimes.indiatimes.com+OR+site:livemint.com+OR+site:business-standard.com+OR+site:moneycontrol.com)&hl=en-IN&gl=IN&ceid=IN:en",
+      "defaultSection": "core-sectors-listed",
+      "trustTier": 2
+    },
+    {
+      "name": "Targeted Search — US & India Tech AI Cloud",
+      "sourceLabel": "Trusted Tech & Business Press",
+      "homeUrl": "https://economictimes.indiatimes.com/tech",
+      "rssUrl": "https://news.google.com/rss/search?q=(AI+OR+cloud+OR+automation+OR+semiconductor+OR+SaaS)+(India+OR+US+OR+OpenAI+OR+Nvidia+OR+Microsoft+OR+Google)+(site:economictimes.indiatimes.com+OR+site:techcrunch.com+OR+site:reuters.com+OR+site:livemint.com)&hl=en-IN&gl=IN&ceid=IN:en",
+      "defaultSection": "tech-ai-cloud",
+      "trustTier": 2
+    },
+    {
+      "name": "Targeted Search — Market-Moving Policy & Politics",
+      "sourceLabel": "Trusted Policy & Business Press",
+      "homeUrl": "https://economictimes.indiatimes.com/news/economy/policy",
+      "rssUrl": "https://news.google.com/rss/search?q=(tariff+OR+cabinet+OR+budget+OR+PLI+OR+%22trade+deal%22+OR+parliament+OR+GST+OR+disinvestment)+(India+OR+economy+OR+markets)+(site:economictimes.indiatimes.com+OR+site:livemint.com+OR+site:business-standard.com+OR+site:reuters.com)&hl=en-IN&gl=IN&ceid=IN:en",
+      "defaultSection": "serious-politics",
+      "trustTier": 2
+    },
+    {
+      "name": "Targeted Search — RBI, IMF & World Bank",
+      "sourceLabel": "Trusted Macro Press",
+      "homeUrl": "https://www.rbi.org.in",
+      "rssUrl": "https://news.google.com/rss/search?q=(RBI+OR+IMF+OR+%22World+Bank%22)+(India+OR+inflation+OR+GDP+OR+rate+OR+liquidity)+(site:economictimes.indiatimes.com+OR+site:livemint.com+OR+site:reuters.com+OR+site:business-standard.com)&hl=en-IN&gl=IN&ceid=IN:en",
+      "defaultSection": "rbi-imf-worldbank",
+      "trustTier": 2
+    },
+    {
+      "name": "Targeted Search — Legal & Investor Regulation",
+      "sourceLabel": "Trusted Legal & Finance Press",
+      "homeUrl": "https://www.sebi.gov.in",
+      "rssUrl": "https://news.google.com/rss/search?q=(SEBI+OR+NCLT+OR+RBI+OR+CCI+OR+%22Supreme+Court%22)+(investors+OR+listed+OR+compliance+OR+corporate+OR+penalty)+(site:economictimes.indiatimes.com+OR+site:livemint.com+OR+site:business-standard.com+OR+site:moneycontrol.com)&hl=en-IN&gl=IN&ceid=IN:en",
+      "defaultSection": "legal-regulatory",
+      "trustTier": 2
+    },
+    {
+      "name": "Targeted Search — High-Impact Major Updates",
+      "sourceLabel": "Trusted Global & Business Press",
+      "homeUrl": "https://www.reuters.com/markets/",
+      "rssUrl": "https://news.google.com/rss/search?q=(acquisition+OR+merger+OR+tariff+OR+OPEC+OR+%22billion%22+OR+Moody+OR+Fitch+OR+%22S%26P%22)+(markets+OR+India+OR+global)+(site:reuters.com+OR+site:economictimes.indiatimes.com+OR+site:livemint.com+OR+site:business-standard.com)&hl=en-IN&gl=IN&ceid=IN:en",
+      "defaultSection": "major-impact",
+      "trustTier": 2
+    }
+  ]
+}
