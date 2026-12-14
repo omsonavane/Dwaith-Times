@@ -24,7 +24,9 @@ jobs:
         env:
           DWAITH_PORTFOLIO: ${{ secrets.DWAITH_PORTFOLIO }}
           DWAITH_WATCHLIST: ${{ secrets.DWAITH_WATCHLIST }}
-        run: ./scripts/refresh-news.ps1 -RootDir "$env:GITHUB_WORKSPACE"
+        run: |
+          $script = if (Test-Path ./scripts/refresh-news.ps1) { "./scripts/refresh-news.ps1" } else { "./refresh-news.ps1" }
+          & $script -RootDir "$env:GITHUB_WORKSPACE"
 
       - name: Publish
         run: |
