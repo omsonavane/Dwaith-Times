@@ -5,8 +5,10 @@
 $ErrorActionPreference = "Stop"
 [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.SecurityProtocolType]::Tls12
 
-$profilePath = Join-Path $RootDir "config\profile.json"
-$feedsPath   = Join-Path $RootDir "config\feeds.json"
+# Works with the normal folder layout (config\...) and with all files in one folder
+$configDir   = if (Test-Path (Join-Path $RootDir "config\profile.json")) { Join-Path $RootDir "config" } else { $RootDir }
+$profilePath = Join-Path $configDir "profile.json"
+$feedsPath   = Join-Path $configDir "feeds.json"
 $dataDir     = Join-Path $RootDir "data"
 $jsonOutPath = Join-Path $dataDir "edition.json"
 $jsOutPath   = Join-Path $dataDir "edition-data.js"
