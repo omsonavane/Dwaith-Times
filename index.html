@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DWAITH TIMES — The Intelligence Edition</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,500;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span id="live-indicator" class="utility-badge">LIVE EDITION</span>
+        <span class="utility-meta">Last updated: <strong id="last-updated">--</strong></span>
+        <span class="utility-sep" aria-hidden="true">•</span>
+        <span class="utility-meta">Next auto-update in <strong id="next-refresh-countdown">12h 00m</strong></span>
+      </div>
+      <div class="utility-right">
+        <input
+          type="search"
+          id="story-filter"
+          class="filter-input"
+          placeholder="Search headlines..."
+          aria-label="Search headlines"
+        />
+        <button id="refresh-btn" class="refresh-btn" type="button" title="Refresh stories and market quotes now">
+          <svg class="refresh-icon" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="23 4 23 10 17 10"></polyline>
+            <polyline points="1 20 1 14 7 14"></polyline>
+            <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path>
+          </svg>
+          <span id="refresh-btn-label">Refresh Now</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Classic NYT / Economic Times Masthead -->
+  <header class="masthead">
+    <div class="container">
+      <div class="masthead-meta-top">
+        <span id="issue-number">VOL. I • ISSUE NO. 001</span>
+        <span class="masthead-edition-center">PERSONAL FINANCIAL &amp; MACRO INTELLIGENCE</span>
+        <span id="dateline-date">--</span>
+      </div>
+      <div class="masthead-double-rule"></div>
+      <div class="masthead-brand">
+        <h1 class="masthead-title">DWAITH TIMES</h1>
+        <p class="masthead-tagline" id="paper-tagline">The Intelligence Edition • Filtered Market, Tech, Policy &amp; Capital Brief</p>
+      </div>
+      <div class="masthead-rule-bottom"></div>
+    </div>
+  </header>
+
+  <!-- Interactive Section Filter Tabs -->
+  <nav class="tabs-bar" aria-label="Filter newspaper sections">
+    <div class="container">
+      <div id="section-tabs" class="tabs-scroll" role="tablist"></div>
+    </div>
+  </nav>
+
+  <!-- Toast Status Banner -->
+  <div id="toast-banner" class="toast-banner hidden" role="status" aria-live="polite"></div>
+
+  <!-- Main Two-Column Broadsheet + Right Markets Sidebar -->
+  <div class="container paper-shell">
+    <main class="broadsheet-main">
+      <!-- Big Lead Story -->
+      <section id="lead-story-slot" class="lead-story-wrap" aria-label="Lead Story"></section>
+
+      <!-- Portfolio Desk & Watchlist Wire -->
+      <div id="desks-container" class="desks-container"></div>
+
+      <!-- Filtered 3-Column Story Sections -->
+      <div id="sections-container" class="sections-container"></div>
+
+      <!-- Trusted Sources Colophon -->
+      <section id="trusted-sources" class="sources-section">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker-red">COLOPHON &amp; VERIFICATION</span>
+            <h2 class="section-heading">Trusted Sources</h2>
+          </div>
+          <span class="section-submeta">Primary Publishers &amp; Regulatory Feeds</span>
+        </div>
+        <p class="sources-intro">
+          Every dispatch in <strong>DWAITH TIMES</strong> links directly to its primary source. Non-market noise, sensationalism, and unverified commentary are filtered out automatically.
+        </p>
+        <div id="sources-grid" class="sources-grid"></div>
+      </section>
+    </main>
+
+    <!-- Right-Hand Markets & Wisdom Sidebar -->
+    <aside class="markets-sidebar" aria-label="Live Markets and Investor Wisdom">
+      <div class="sidebar-sticky">
+        <section class="sidebar-panel">
+          <div class="sidebar-header">
+            <span class="section-kicker-red">LIVE MARKETS</span>
+            <h2 class="sidebar-title">Market Snapshot</h2>
+          </div>
+          <div id="markets-list" class="markets-list"></div>
+          <div class="markets-footnote" id="markets-updated-note">Quotes updated with edition</div>
+        </section>
+
+        <section class="sidebar-panel quote-panel" aria-label="Famous Investor Quote">
+          <span class="section-kicker-red">INVESTOR WISDOM</span>
+          <blockquote class="quote-text" id="investor-quote-text"></blockquote>
+          <div class="quote-author" id="investor-quote-author"></div>
+        </section>
+
+        <section class="sidebar-panel edition-notes">
+          <span class="section-kicker-red">EDITION BRIEF</span>
+          <p class="edition-note-copy">
+            <strong id="story-count-badge">--</strong> curated reads across 11 core beats. Auto-refreshes every <strong>12 hours</strong>.
+          </p>
+        </section>
+      </div>
+    </aside>
+  </div>
+
+  <footer class="paper-footer">
+    <div class="container footer-inner">
+      <span><strong>DWAITH TIMES</strong> • Personal Intelligence Edition</span>
+      <span>Auto-updates every 12 hours • Click Refresh Now at top for live sync</span>
+    </div>
+  </footer>
+
+  <script src="data/edition-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
