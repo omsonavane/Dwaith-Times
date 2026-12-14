@@ -1,0 +1,39 @@
+name: Update edition
+
+on:
+  schedule:
+    - cron: "10 1,13 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-edition
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build fresh edition
+        shell: pwsh
+        env:
+          DWAITH_PORTFOLIO: ${{ secrets.DWAITH_PORTFOLIO }}
+          DWAITH_WATCHLIST: ${{ secrets.DWAITH_WATCHLIST }}
+        run: ./scripts/refresh-news.ps1 -RootDir "$env:GITHUB_WORKSPACE"
+
+      - name: Publish
+        run: |
+          git config user.name "dwaith-times-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/edition.json data/edition-data.js
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Edition $(TZ=Asia/Kolkata date '+%d %b %Y %H:%M IST')"
+            git push
+          fi
