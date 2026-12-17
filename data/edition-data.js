@@ -4,72 +4,72 @@ window.DWAITH_TIMES_EDITION = {
   "issueNumber": "ISSUE NO. 009",
   "volumeLabel": "VOL. I",
   "dateline": "Thursday, 17 December 2026",
-  "generatedAtIso": "2026-12-17T12:44:21.5152273+05:30",
-  "generatedAtDisplay": "17 Dec 2026, 12:44 PM IST",
-  "nextRefreshIso": "2026-12-18T00:44:21.5152273+05:30",
-  "nextRefreshDisplay": "18 Dec 2026, 12:44 AM IST",
+  "generatedAtIso": "2026-12-17T23:54:51.1205801+05:30",
+  "generatedAtDisplay": "17 Dec 2026, 11:54 PM IST",
+  "nextRefreshIso": "2026-12-18T11:54:51.1205801+05:30",
+  "nextRefreshDisplay": "18 Dec 2026, 11:54 AM IST",
   "refreshIntervalHours": 12,
   "totalStories": 99,
   "quote": {
-    "quote": "The stock market is a device for transferring money from the impatient to the patient.",
-    "author": "Warren Buffett",
-    "title": "Chairman, Berkshire Hathaway"
+    "quote": "The big money is not in the buying and the selling, but in the waiting.",
+    "author": "Charlie Munger",
+    "title": "Former Vice Chairman, Berkshire Hathaway"
   },
   "markets": [
     {
       "label": "Nifty 50",
       "sublabel": "NSE Benchmark",
-      "value": "25,639.35",
-      "change": "-27.35 (-0.11%)",
+      "value": "25,660.25",
+      "change": "-6.45 (-0.03%)",
       "direction": "down"
     },
     {
       "label": "BSE Sensex",
       "sublabel": "30-Stock Index",
-      "value": "83,512.74",
-      "change": "-24.58 (-0.03%)",
+      "value": "83,527.41",
+      "change": "-1,075.09 (-1.27%)",
       "direction": "down"
     },
     {
       "label": "Bank Nifty",
       "sublabel": "NSE Banking",
-      "value": "63,545.90",
-      "change": "+294.95 (+0.47%)",
+      "value": "63,579.75",
+      "change": "+328.80 (+0.52%)",
       "direction": "up"
     },
     {
       "label": "Gold (COMEX)",
       "sublabel": "USD / Troy Oz",
-      "value": "$3,702.10",
-      "change": "+63.30 (+1.74%)",
+      "value": "$3,734.80",
+      "change": "+96.00 (+2.64%)",
       "direction": "up"
     },
     {
       "label": "Silver (COMEX)",
       "sublabel": "USD / Troy Oz",
-      "value": "$43.38",
-      "change": "+1.61 (+3.85%)",
+      "value": "$43.83",
+      "change": "+2.06 (+4.94%)",
       "direction": "up"
     },
     {
       "label": "India 10Y G-Sec",
       "sublabel": "Sovereign Yield",
-      "value": "7.223%",
-      "change": "+0.011 (-0.076%)",
+      "value": "7.24%",
+      "change": "+0.028 (-0.191%)",
       "direction": "up"
     },
     {
       "label": "US 10Y Treasury",
       "sublabel": "Benchmark Yield",
-      "value": "4.895%",
-      "change": "+0.056 (+1.16%)",
+      "value": "4.979%",
+      "change": "+0.084 (+1.72%)",
       "direction": "up"
     },
     {
       "label": "USD / INR",
       "sublabel": "Spot FX",
-      "value": "₹92.19",
-      "change": "+0.11 (+0.12%)",
+      "value": "₹92.28",
+      "change": "+0.20 (+0.22%)",
       "direction": "up"
     }
   ],
@@ -82,7 +82,17 @@ window.DWAITH_TIMES_EDITION = {
       "sectionTitle": "Tech Industry: USA & India",
       "sectionId": "tech-ai-cloud",
       "publishedDisplay": "17 Dec 2026, 12:00 PM IST",
-      "relativeAge": "44m ago"
+      "relativeAge": "11h ago"
+    },
+    {
+      "title": "India's 'Big Pharma' cash in on the global weight-loss drug boom",
+      "summary": "Indian contract manufacturers are gaining orders as global demand for weight-loss medicines strains drugmakers’ production capacity. Patent expiry for Novo Nordisk’s semaglutide in several markets has also opened opportunities for...",
+      "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/indias-big-pharma-cash-in-on-the-global-weight-loss-drug-boom-laurus-labs-shares-divis-labs-neuland-granules-india-shaily-engineering-glp-1-drugs-zepbound-wegovy-ozempic-novo-nordisk/articleshow/136812948.cms",
+      "source": "The Economic Times",
+      "sectionTitle": "Core Sectors & Listed Companies",
+      "sectionId": "core-sectors-listed",
+      "publishedDisplay": "17 Dec 2026, 01:05 PM IST",
+      "relativeAge": "10h ago"
     },
     {
       "title": "Enterprises to raise AI spending in 2027 even as returns remain uneven",
@@ -93,16 +103,6 @@ window.DWAITH_TIMES_EDITION = {
       "sectionId": "tech-ai-cloud",
       "publishedDisplay": "16 Dec 2026, 08:34 AM IST",
       "relativeAge": "1d ago"
-    },
-    {
-      "title": "L&T Finance reports AI-led productivity gains equivalent to over 150 employees, saves Rs 11 crore",
-      "summary": "L&T Finance reported productivity gains equivalent to over 150 employees through artificial intelligence and automation. The company saved nearly 49,500 annual man-hours and reported more than Rs 11 crore in savings. AI platforms...",
-      "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/lt-finance-reports-ai-led-productivity-gains-equivalent-to-over-150-employees-saves-rs-11-crore/136808892",
-      "source": "ET CIO",
-      "sectionTitle": "Tech Industry: USA & India",
-      "sectionId": "tech-ai-cloud",
-      "publishedDisplay": "17 Dec 2026, 11:00 AM IST",
-      "relativeAge": "1h ago"
     }
   ],
   "sections": [
@@ -121,7 +121,7 @@ window.DWAITH_TIMES_EDITION = {
           "sourceUrl": "https://cio.economictimes.indiatimes.com",
           "publishedAt": "2026-12-17T12:00:00.0000000+05:30",
           "publishedDisplay": "17 Dec 2026, 12:00 PM IST",
-          "relativeAge": "44m ago"
+          "relativeAge": "11h ago"
         },
         {
           "id": "dt-story-2",
@@ -143,18 +143,18 @@ window.DWAITH_TIMES_EDITION = {
           "sourceUrl": "https://cio.economictimes.indiatimes.com",
           "publishedAt": "2026-12-17T11:00:00.0000000+05:30",
           "publishedDisplay": "17 Dec 2026, 11:00 AM IST",
-          "relativeAge": "1h ago"
+          "relativeAge": "12h ago"
         },
         {
           "id": "dt-story-4",
-          "title": "S&P 500, Nasdaq rise as chip stocks rebound, Micron jumps 6% on Apple deal",
-          "summary": "US stocks advanced Wednesday as semiconductor shares drove a tech rebound. Micron climbed after an Apple manufacturing agreement, and the chip index gained; Nvidia, AMD and Jabil rose, while Apple and Amazon fell. Potential US chip...",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-open-as-ai-sector-recovers/articleshow/136795417.cms",
-          "source": "The Economic Times",
-          "sourceUrl": "https://economictimes.indiatimes.com/markets",
-          "publishedAt": "2026-12-16T20:33:12.0000000+05:30",
-          "publishedDisplay": "16 Dec 2026, 08:33 PM IST",
-          "relativeAge": "16h ago"
+          "title": "India-US trade deal chip math: Indian companies may spend up to $40 billion yearly on Nvidia, other US-made AI chips",
+          "summary": "India could spend up to $40 billion annually on US-made AI chips and data centre equipment under the proposed $500 billion India-US trade deal.",
+          "url": "https://www.livemint.com/economy/indiaus-trade-deal-chip-math-indian-companies-could-spend-up-to-40-billion-a-year-on-nvidia-ai-chips-and-gear-11797432213350.html",
+          "source": "Mint",
+          "sourceUrl": "https://www.livemint.com/economy",
+          "publishedAt": "2026-12-17T18:24:55.9182907+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
+          "relativeAge": "Just now"
         },
         {
           "id": "dt-story-5",
@@ -163,53 +163,53 @@ window.DWAITH_TIMES_EDITION = {
           "url": "https://www.livemint.com/industry/india-cybersecurity-startups-long-term-contracts-11797405105656.html",
           "source": "Mint",
           "sourceUrl": "https://www.livemint.com/industry",
-          "publishedAt": "2026-12-17T07:14:24.5621239+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
+          "publishedAt": "2026-12-17T18:24:56.1502366+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
           "relativeAge": "Just now"
         },
         {
           "id": "dt-story-6",
-          "title": "India-US trade deal chip math: Indian companies may spend up to $40 billion yearly on Nvidia, other US-made AI chips",
-          "summary": "India could spend up to $40 billion annually on US-made AI chips and data centre equipment under the proposed $500 billion India-US trade deal.",
-          "url": "https://www.livemint.com/economy/indiaus-trade-deal-chip-math-indian-companies-could-spend-up-to-40-billion-a-year-on-nvidia-ai-chips-and-gear-11797432213350.html",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com/economy",
-          "publishedAt": "2026-12-17T07:14:24.4980787+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
-          "relativeAge": "Just now"
+          "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+          "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishedAt": "2026-12-17T17:42:57.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:12 PM IST",
+          "relativeAge": "41m ago"
         },
         {
           "id": "dt-story-7",
-          "title": "Kotak Mahindra Bank to raise cybersecurity spending to 20% of tech budget amid rising threats: CTO explains why",
-          "summary": "Kotak Mahindra Bank plans to double the share of technology spending devoted to cybersecurity, from 10% to 20%, over the next year. The investment will target cloud protection, data security, third-party vendors and AI systems as cyber...",
-          "url": "https://www.livemint.com/industry/banking/kotak-mahindra-bank-to-raise-cybersecurity-spending-to-20-of-tech-budget-amid-rising-threats-cto-explains-why-11797354161886.html",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com/industry",
-          "publishedAt": "2026-12-17T07:14:24.5644992+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
-          "relativeAge": "Just now"
+          "title": "Synopsys launches next-generation TCAD platform to accelerate semiconductor R&D",
+          "summary": "Synopsys has introduced Sentaurus II, a platform that brings together technology computer-aided design (TCAD), artificial intelligence and GPU acceleration for semiconductor research and manufacturing. Chipmakers can simulate devices...",
+          "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/synopsys-launches-next-generation-tcad-platform-to-accelerate-semiconductor-rd/136722680",
+          "source": "ET CIO",
+          "sourceUrl": "https://cio.economictimes.indiatimes.com",
+          "publishedAt": "2026-12-14T18:00:00.0000000+05:30",
+          "publishedDisplay": "14 Dec 2026, 06:00 PM IST",
+          "relativeAge": "3d ago"
         },
         {
           "id": "dt-story-8",
-          "title": "US markets today: Micron shares rise on Apple deal; NVIDIA, Anthropic, other AI stocks rise after Wall Street rebound",
-          "summary": "US markets today: AMD stock led the gains by surging 9.3%, Micron Technology stock jumped 7.9%, Nvidia stock rose as much as 3.4%, and Broadcom stock advanced 3.1%. Arm Holdings stock also climbed around 9%, while Anthropic shares rose...",
-          "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-micron-shares-rise-on-apple-deal-nvidia-micron-other-ai-stocks-rise-following-wall-street-rebound-11797473040776.html",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com/market",
-          "publishedAt": "2026-12-17T07:14:24.3979777+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
-          "relativeAge": "Just now"
+          "title": "From checklists to intelligence: how artificial intelligence is rewriting M&A IT execution",
+          "summary": "M&A transactions grow in scale and complexity, pressuring teams to decide faster and limit losses. Workshops, spreadsheets and manual governance can miss dependencies, raising risks around agreements, operations and transitions. EY AI...",
+          "url": "https://cio.economictimes.indiatimes.com/news/artificial-intelligence/from-checklists-to-intelligence-how-artificial-intelligence-is-rewriting-ma-it-execution/136713652",
+          "source": "ET CIO",
+          "sourceUrl": "https://cio.economictimes.indiatimes.com",
+          "publishedAt": "2026-12-14T08:00:00.0000000+05:30",
+          "publishedDisplay": "14 Dec 2026, 08:00 AM IST",
+          "relativeAge": "3d ago"
         },
         {
           "id": "dt-story-9",
-          "title": "Global Market Today: Asian stocks rise as AI optimism builds, oil gains",
-          "summary": "Asian markets rallied as gains in US chip stocks revived optimism about artificial intelligence, lifting South Korean tech shares. Japan's shares advanced, and the Kospi climbed 2.1%, led by SK Hynix and Samsung. Investors feared...",
-          "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-ai-optimism-builds-oil-gains/articleshow/136805883.cms",
-          "source": "The Economic Times",
-          "sourceUrl": "https://economictimes.indiatimes.com/markets",
-          "publishedAt": "2026-12-17T06:23:03.0000000+05:30",
-          "publishedDisplay": "17 Dec 2026, 06:23 AM IST",
-          "relativeAge": "6h ago"
+          "title": "Up to $211bn of Nvidia’s sales next year rides on cash-strapped neoclouds. How far will it go to save them?",
+          "summary": "Up to $211 billion in potential Nvidia sales next year depends on 11 major neocloud partners, but funding shortages, delayed data centres and tighter lending are threatening their expansion plans. How far will Jensen Huang go to keep...",
+          "url": "https://www.livemint.com/companies/news/up-to-211bn-of-nvidia-s-sales-next-year-rides-on-cash-strapped-neoclouds-how-far-will-it-go-to-save-them-11797509998021.html",
+          "source": "Mint",
+          "sourceUrl": "https://www.livemint.com/companies",
+          "publishedAt": "2026-12-17T18:24:55.7708565+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
+          "relativeAge": "Just now"
         }
       ]
     },
@@ -221,102 +221,102 @@ window.DWAITH_TIMES_EDITION = {
       "stories": [
         {
           "id": "dt-story-10",
-          "title": "Centre to appoint legal, market advisers for longer terms for PSU stake sales, IPOs",
-          "summary": "The current practice is to appoint advisers for individual transactions involving government equity dilution.",
-          "url": "https://www.livemint.com/companies/news/centre-appoint-legal-market-advisers-longer-terms-psu-stake-sales-ipo-11797404579118.html",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com/companies",
-          "publishedAt": "2026-12-17T07:14:24.4712746+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
-          "relativeAge": "Just now"
+          "title": "India's 'Big Pharma' cash in on the global weight-loss drug boom",
+          "summary": "Indian contract manufacturers are gaining orders as global demand for weight-loss medicines strains drugmakers’ production capacity. Patent expiry for Novo Nordisk’s semaglutide in several markets has also opened opportunities for...",
+          "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/indias-big-pharma-cash-in-on-the-global-weight-loss-drug-boom-laurus-labs-shares-divis-labs-neuland-granules-india-shaily-engineering-glp-1-drugs-zepbound-wegovy-ozempic-novo-nordisk/articleshow/136812948.cms",
+          "source": "The Economic Times",
+          "sourceUrl": "https://economictimes.indiatimes.com/industry",
+          "publishedAt": "2026-12-17T13:05:58.0000000+05:30",
+          "publishedDisplay": "17 Dec 2026, 01:05 PM IST",
+          "relativeAge": "10h ago"
         },
         {
           "id": "dt-story-11",
+          "title": "India explores commercial model to use battery storage for grid stability",
+          "summary": "The role of BESS systems for grid stabilization gains importance after a 13 May disturbance led to a sudden loss of almost 9 gigawatts of power from the grid at Khavda in Gujarat, where India’s largest renewable energy cluster is...",
+          "url": "https://www.livemint.com/industry/commercial-model-battery-energy-storage-systems-grid-stability-india-11797489805013.html",
+          "source": "Mint",
+          "sourceUrl": "https://www.livemint.com/industry",
+          "publishedAt": "2026-12-17T18:24:56.1426082+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
+          "relativeAge": "Just now"
+        },
+        {
+          "id": "dt-story-12",
+          "title": "Govt preps a standing team for PSU stake sales",
+          "summary": "Under government's new strategy, the empanelled legal and capital markets advisors for disinvestment to have longer tenures to nimbly handle stake sales in central public sector enterprises as they come up. These advisers are currently...",
+          "url": "https://www.livemint.com/companies/news/centre-appoint-legal-market-advisers-longer-terms-psu-stake-sales-ipo-11797404579118.html",
+          "source": "Mint",
+          "sourceUrl": "https://www.livemint.com/companies",
+          "publishedAt": "2026-12-17T18:24:55.7790283+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
+          "relativeAge": "Just now"
+        },
+        {
+          "id": "dt-story-13",
+          "title": "Glenmark arm receives USFDA 'Study May Proceed' notification for cancer drug ISB 2301",
+          "summary": "Glenmark said Ichnos Glenmark Innovation received US clearance to advance ISB 2301 into human testing. IGI plans to start a Phase 1 trial among advanced solid tumour patients during the first half of 2027. The open-label study will...",
+          "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/glenmark-arm-receives-usfda-study-may-proceed-notification-for-cancer-drug-isb-2301/articleshow/136816418.cms",
+          "source": "The Economic Times",
+          "sourceUrl": "https://economictimes.indiatimes.com/industry",
+          "publishedAt": "2026-12-17T15:10:42.0000000+05:30",
+          "publishedDisplay": "17 Dec 2026, 03:10 PM IST",
+          "relativeAge": "8h ago"
+        },
+        {
+          "id": "dt-story-14",
+          "title": "Dividend jackpot: Who paid the biggest dividends in 2026? TCS, HDFC Bank, ITC, Infosys or ONGC? Top 7 companies ranked",
+          "summary": "TCS led the 2026 dividend rankings with ₹112 per share and an aggregate payout of ₹40,521.60 crore. Infosys, HDFC Bank, ONGC, ITC, Coal India and HCL Tech also featured among the leading dividend-paying companies.",
+          "url": "https://www.livemint.com/market/stock-market-news/dividend-jackpot-who-paid-the-biggest-dividends-in-2026-tcs-hdfc-bank-itc-infosys-or-ongc-top-7-companies-ranked-11797497394750.html",
+          "source": "Mint",
+          "sourceUrl": "https://www.livemint.com/market",
+          "publishedAt": "2026-12-17T18:24:55.5576324+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
+          "relativeAge": "Just now"
+        },
+        {
+          "id": "dt-story-15",
+          "title": "Pace Digitek subsidiary wins ₹260 crore battery storage order from U-Solar",
+          "summary": "Full report published by ET EnergyWorld covering Pharma, Solar, Renewables, PSU, Commodities, Auto & Corporate Updates developments and market implications.",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOWV9UVWYtMEdSMjdVcDVocThaMVkyc2VVS3dNM0RicHF2N3hwRnZhRG40bGZwQmcyaUtqRGMtV2piNzkyNEhueHVTdnl2LUtPSkZyRTcwYUI0V2RSVUFKaWhaUW9WUEZoTFF6WktrYWZaYVBFUHdudTMzU0VJbnhHRjJXMTZwZ2I2NFBmNG5rVGd3YkFVXzZxU3lWSDZ1RnYxNkpGOXVJaDBsRjE2aFU4cVg4aGFkVjJPNHhDOFlDZ2RZSlpJd0lqOElYcGIxcjkyZnVsU0xzeHN4NUFycnRsQzdUN3l1TWV4TlVjNUpFZklNdVI3OWlBSGRPU2pKZVZ1QkI1QnRlYzYwY2pIc2fSAdoBQVVfeXFMTmtncWJWelpOR2FBdmtJUjhjTjBRekVlWUI0RXkxQWZCV2I3YXk5NDVSbE5ZbFZYTWRmc2lkZzZTbjI2b0s5RlIyZ0dETHNOMzUxWXgyZnE4aldDUk9nZHgzQ3RSR3pwUDR4T1BpZkFhdzFSblBUSml5dUkwY2hmOFlQNDJDSUpZN0pPZHZoZHBIcFcyelpQSjFOUGU3ZElMXzlzVE1tRzhkVndOUnZ0c0JsUE5hZG1UY3puSV95RjJNcTI0OWlheEFQd1JXQXBZNEpwdVhINnpta0E?oc=5",
+          "source": "ET EnergyWorld",
+          "sourceUrl": "https://energy.economictimes.indiatimes.com",
+          "publishedAt": "2026-12-17T10:18:01.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 03:48 PM IST",
+          "relativeAge": "8h ago"
+        },
+        {
+          "id": "dt-story-16",
           "title": "Deep Industries secures ₹208 crore ONGC contract for gas services in Karaikal: All you need to know",
           "summary": "Deep Industries has secured a three-year, ₹208 crore contract from ONGC to provide gas compression, dehydration and dew point depression services at various locations of its Cauvery Asset in Karaikal.",
           "url": "https://www.livemint.com/companies/news/deep-industries-secures-rs-208-crore-ongc-contract-for-gas-services-in-karaikal-all-you-need-to-know-11797489541096.html",
           "source": "Mint",
           "sourceUrl": "https://www.livemint.com/companies",
-          "publishedAt": "2026-12-17T07:14:24.4683614+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
+          "publishedAt": "2026-12-17T18:24:55.7751826+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
           "relativeAge": "Just now"
         },
         {
-          "id": "dt-story-12",
+          "id": "dt-story-17",
           "title": "From toys to medicines: What Indian MSMEs, auto and pharma companies stand to gain from US trade deal- Govt explains",
           "summary": "From Indian toys and textiles to auto parts and generic medicines, here's what the India-US interim trade agreement means for domestic businesses and exporters.",
           "url": "https://www.livemint.com/economy/from-toys-to-medicines-what-indian-msmes-auto-and-pharma-companies-stand-to-gain-from-us-trade-deal-govt-explains-11797338870253.html",
           "source": "Mint",
           "sourceUrl": "https://www.livemint.com/economy",
-          "publishedAt": "2026-12-17T07:14:24.5007396+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
+          "publishedAt": "2026-12-17T18:24:55.9223585+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
           "relativeAge": "Just now"
-        },
-        {
-          "id": "dt-story-13",
-          "title": "Cochin Shipyard launches 3 advanced vessels for international clients, including world's first hydrogen-powered ship",
-          "summary": "The launches underline CSL's growing capabilities in building specialised vessels for the global offshore wind energy and sustainable shipping industries",
-          "url": "https://www.livemint.com/companies/news/cochin-shipyard-launches-3-advanced-vessels-for-international-clients-including-worlds-first-hydrogen-powered-ship-11797438406844.html",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com/companies",
-          "publishedAt": "2026-12-17T07:14:24.4747646+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
-          "relativeAge": "Just now"
-        },
-        {
-          "id": "dt-story-14",
-          "title": "Reliance taps into Venezuela, with OVL and Repsol as partners",
-          "summary": "Reliance Industries, along with ONGC Videsh and Repsol, has signed a contract with Petróleos de Venezuela to operate the Carabobo-1 oil project.",
-          "url": "https://www.livemint.com/companies/news/reliance-industries-ongc-videsh-repsol-venezuela-oil-gas-deal-11797478549561.html",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com/companies",
-          "publishedAt": "2026-12-17T07:14:24.4702617+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
-          "relativeAge": "Just now"
-        },
-        {
-          "id": "dt-story-15",
-          "title": "India's auto boom goes ka-ching for Japan's Honda, Toyota and Suzuki",
-          "summary": "Honda, Toyota and Suzuki's Indian subsidiaries paid more than ₹11,000 crore in dividends to their Japanese parents in FY26, even as the automakers line up fresh investments to expand capacity and strengthen their market positions.",
-          "url": "https://www.livemint.com/companies/news/japanese-automakers-india-dividends-honda-toyota-maruti-suzuki-11797477598357.html",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com/companies",
-          "publishedAt": "2026-12-17T07:14:24.4688340+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
-          "relativeAge": "Just now"
-        },
-        {
-          "id": "dt-story-16",
-          "title": "India-US trade deal may boost LPG, LNG flows, but crude sourcing to hinge on economics",
-          "summary": "India-US trade deal could boost India's LPG and LNG imports from the US, but a major shift in crude oil sourcing is unlikely, according to Kpler. Prices, shipping costs, refinery requirements and Russian crude discounts will continue to...",
-          "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/india-us-trade-deal-may-boost-lpg-lng-flows-but-crude-sourcing-to-hinge-on-economics/articleshow/136781669.cms",
-          "source": "The Economic Times",
-          "sourceUrl": "https://economictimes.indiatimes.com/industry",
-          "publishedAt": "2026-12-16T13:27:40.0000000+05:30",
-          "publishedDisplay": "16 Dec 2026, 01:27 PM IST",
-          "relativeAge": "23h ago"
-        },
-        {
-          "id": "dt-story-17",
-          "title": "HDFC Bank, Maruti among 10 stocks with fresh ‘buy’ calls offering up to 36% upside",
-          "summary": "Domestic brokerages have issued buy recommendations on ten stocks, forecasting upside of as much as 36%. The picks cover banking, healthcare, automobiles and technology, and include HDFC Bank, Axis Bank, Glenmark Pharma, Alembic Pharma...",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-maruti-among-10-stocks-with-fresh-buy-calls-offering-up-to-36-upside/slideshow/136778249.cms",
-          "source": "The Economic Times",
-          "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks",
-          "publishedAt": "2026-12-16T10:30:56.0000000+05:30",
-          "publishedDisplay": "16 Dec 2026, 10:30 AM IST",
-          "relativeAge": "1d ago"
         },
         {
           "id": "dt-story-18",
-          "title": "Acme Solar Holdings among 5 stocks that dropped below their VWAPs",
-          "summary": "​VWAP represents a stock’s average traded price during the day, weighted by volume. A close below VWAP indicates that the stock ended the session below its volume-weighted average price.",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/acme-solar-holdings-among-5-stocks-that-dropped-below-their-vwaps/slideshow/136777177.cms",
+          "title": "Zydus Lifesciences receives USFDA EIR for Ahmedabad plant",
+          "summary": "Zydus Lifesciences said it received an EIR from the USFDA for its Moraiya manufacturing plant. The inspection took place from October 5 to 13, 2026, at the Ahmedabad facility. It was classified as Voluntary Action Indicated, meaning...",
+          "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/zydus-lifesciences-receives-usfda-eir-for-ahmedabad-plant/articleshow/136813546.cms",
           "source": "The Economic Times",
-          "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks",
-          "publishedAt": "2026-12-16T09:28:18.0000000+05:30",
-          "publishedDisplay": "16 Dec 2026, 09:28 AM IST",
-          "relativeAge": "1d ago"
+          "sourceUrl": "https://economictimes.indiatimes.com/industry",
+          "publishedAt": "2026-12-17T13:18:29.0000000+05:30",
+          "publishedDisplay": "17 Dec 2026, 01:18 PM IST",
+          "relativeAge": "10h ago"
         }
       ]
     },
@@ -328,6 +328,39 @@ window.DWAITH_TIMES_EDITION = {
       "stories": [
         {
           "id": "dt-story-19",
+          "title": "Why US stocks are rising: Nasdaq, S&P surge over 2% as chip stocks extend rally",
+          "summary": "US stocks rallied on Thursday, with the S&P 500 and Nasdaq gaining over 2% as semiconductor shares extended their recovery. Nvidia surged 8.5%, while investors tracked Commerce Secretary Howard Lutnick's Senate testimony on chip exports...",
+          "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-on-chips-boost-lutnick-testimony-in-focus/articleshow/136825544.cms",
+          "source": "The Economic Times",
+          "sourceUrl": "https://economictimes.indiatimes.com/markets",
+          "publishedAt": "2026-12-17T20:09:21.0000000+05:30",
+          "publishedDisplay": "17 Dec 2026, 08:09 PM IST",
+          "relativeAge": "3h ago"
+        },
+        {
+          "id": "dt-story-20",
+          "title": "US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus",
+          "summary": "US Stock Market Today: US stock futures rallied on Thursday as fresh AI deals lifted sentiment, with Nvidia shares gaining 5% and Nasdaq futures jumping nearly 2%. Investors now await Micron's earnings and key US economic data for fresh...",
+          "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-today-nasdaq-futures-jump-2-as-ai-rally-lifts-sentiment-nvidia-gains-5-micron-results-in-focus-11797501637645.html",
+          "source": "Mint",
+          "sourceUrl": "https://www.livemint.com/market",
+          "publishedAt": "2026-12-17T18:24:55.5546533+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
+          "relativeAge": "Just now"
+        },
+        {
+          "id": "dt-story-21",
+          "title": "NSE among 5 stocks that hit 52-week highs and rallied up to 27% in a month",
+          "summary": "Five BSE 200 stocks, including Apollo Hospitals, Marico, NSE, Sun Pharma and Zydus Lifesciences, touched fresh 52-week highs as Sensex gained 49 points. NSE led monthly gains at nearly 27%, followed by Sun Pharma and Apollo Hospitals.",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-among-5-stocks-that-hit-52-week-highs-and-rallied-up-to-27-in-a-month/slideshow/136819912.cms",
+          "source": "The Economic Times",
+          "sourceUrl": "https://economictimes.indiatimes.com/markets",
+          "publishedAt": "2026-12-17T17:03:08.0000000+05:30",
+          "publishedDisplay": "17 Dec 2026, 05:03 PM IST",
+          "relativeAge": "6h ago"
+        },
+        {
+          "id": "dt-story-22",
           "title": "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
           "summary": "SanDisk shares surged nearly 12% as memory and semiconductor stocks rebounded on Wall Street ahead of Micron's quarterly earnings. Optimism over AI-driven memory demand, potential US-China semiconductor cooperation and bargain buying...",
           "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sandisk-stock-jumps-12-whats-driving-the-rally-and-where-could-shares-be-headed-next/slideshow/136812295.cms",
@@ -335,10 +368,10 @@ window.DWAITH_TIMES_EDITION = {
           "sourceUrl": "https://economictimes.indiatimes.com/markets",
           "publishedAt": "2026-12-17T12:07:09.0000000+05:30",
           "publishedDisplay": "17 Dec 2026, 12:07 PM IST",
-          "relativeAge": "37m ago"
+          "relativeAge": "11h ago"
         },
         {
-          "id": "dt-story-20",
+          "id": "dt-story-23",
           "title": "India tech stocks’ lead over Asian peers faces Accenture earnings test",
           "summary": "Indian equities outperformed Asian peers this quarter, as attention turns to Accenture’s earnings for clues on worldwide technology spending. Nifty IT climbed nearly 19%, while its regional benchmark fell 28%. Accenture is expected to...",
           "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test/articleshow/136807592.cms",
@@ -346,40 +379,7 @@ window.DWAITH_TIMES_EDITION = {
           "sourceUrl": "https://economictimes.indiatimes.com/markets",
           "publishedAt": "2026-12-17T08:26:03.0000000+05:30",
           "publishedDisplay": "17 Dec 2026, 08:26 AM IST",
-          "relativeAge": "4h ago"
-        },
-        {
-          "id": "dt-story-21",
-          "title": "Stock market crash: Nifty near 25,500, Sensex tanks 1500 points in two days; why is market down today? 5 reasons",
-          "summary": "Stock market crash: Despite big deals like India-EU trade deal and India-Canada trade deals, the Indian stock market continued to remain under the bears' grip on Thursday",
-          "url": "https://www.livemint.com/market/stock-market-news/stock-market-crash-nifty-near-25-500-sensex-tanks-1500-points-in-two-days-why-is-market-down-today-5-reasons-11797479626537.html",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com/market",
-          "publishedAt": "2026-12-17T07:14:24.3945802+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
-          "relativeAge": "Just now"
-        },
-        {
-          "id": "dt-story-22",
-          "title": "India-EU trade deal: How ‘Mother of all Deals’ may impact Sensex, Nifty, other indices of Indian stock market? Explained",
-          "summary": "India-EU trade deal: The India-European Union (EU) free trade agreement, dubbed the ‘Mother of All Deals’, is expected to give a long-term boost to the Indian stock market.",
-          "url": "https://www.livemint.com/market/stock-market-news/indiaeu-trade-deal-how-mother-of-all-deals-may-impact-sensex-nifty-other-indices-of-indian-stock-market-explained-11797475417575.html",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com/market",
-          "publishedAt": "2026-12-17T07:14:24.3969200+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
-          "relativeAge": "Just now"
-        },
-        {
-          "id": "dt-story-23",
-          "title": "CUPID shares: Multibagger rally or valuation trap? 5 things investors should check before buying this mid-cap stock",
-          "summary": "CUPID shares are one of the multibagger stocks that the Indian stock market has delivered in recent years",
-          "url": "https://www.livemint.com/market/stock-market-news/cupid-shares-multibagger-rally-or-valuation-trap-5-things-investors-should-check-before-buying-this-mid-cap-stock-11797484806550.html",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com/market",
-          "publishedAt": "2026-12-17T07:14:24.3893650+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
-          "relativeAge": "Just now"
+          "relativeAge": "15h ago"
         },
         {
           "id": "dt-story-24",
@@ -390,39 +390,39 @@ window.DWAITH_TIMES_EDITION = {
           "sourceUrl": "https://economictimes.indiatimes.com/markets",
           "publishedAt": "2026-12-17T11:15:17.0000000+05:30",
           "publishedDisplay": "17 Dec 2026, 11:15 AM IST",
-          "relativeAge": "1h ago"
+          "relativeAge": "12h ago"
         },
         {
           "id": "dt-story-25",
-          "title": "Stock Market Live Updates: Sensex rallies over 600 pts from day's low, turns positive; Nifty trades flat",
-          "summary": "Full report published by The Economic Times covering Benchmarks, Institutional Flows & Equity Strategy developments and market implications.",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-jio-hindalco-share-price-17-december-2026/liveblog/136806568.cms",
-          "source": "The Economic Times",
-          "sourceUrl": "https://economictimes.indiatimes.com/markets",
-          "publishedAt": "2026-12-17T07:02:40.0000000+05:30",
-          "publishedDisplay": "17 Dec 2026, 07:02 AM IST",
-          "relativeAge": "5h ago"
+          "title": "Willing to pick a Tata Group stock? Tata Motors vs Tata Steel: Which stock to buy amid Indian stock market's rebound?",
+          "summary": "Tata Group stock to buy: Experts believe Tata Motors offers an automobile growth story, while Tata Steel is a cyclical metals recovery play",
+          "url": "https://www.livemint.com/market/stock-market-news/willing-to-pick-a-tata-group-stock-tata-motors-vs-tata-steel-which-stock-to-buy-amid-indian-stock-markets-rebound-11797495418314.html",
+          "source": "Mint",
+          "sourceUrl": "https://www.livemint.com/market",
+          "publishedAt": "2026-12-17T18:24:55.5565458+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
+          "relativeAge": "Just now"
         },
         {
           "id": "dt-story-26",
-          "title": "Taiwanese Stocks Rise on Stabilization Fund Hopes, Tech Rally",
-          "summary": "Taiwanese stocks extended gains, outperforming regional peers as growing calls to expand the island’s market stabilization fund fueled hopes for further equity support.",
-          "url": "https://www.livemint.com/market/taiwanese-stocks-rise-on-stabilization-fund-hopes-tech-rally-11797478462130.html",
+          "title": "US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks extend Wall Street rally for 2nd day; Accenture Q1 out",
+          "summary": "Wall Street extended its rebound for a second day, with the Nasdaq gaining 3% and Nvidia surging 10% as investors returned to AI-linked stocks. Despite the rally, the S&amp;P 500 remains about 9% below its record high and faces a fourth...",
+          "url": "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html",
           "source": "Mint",
           "sourceUrl": "https://www.livemint.com/market",
-          "publishedAt": "2026-12-17T07:14:24.3959115+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
+          "publishedAt": "2026-12-17T18:24:55.5465266+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
           "relativeAge": "Just now"
         },
         {
           "id": "dt-story-27",
-          "title": "MiniMax’s New Model Sparks Valuation Rethink With 150% Rally",
-          "summary": "A nearly 150% rally since November has prompted a fresh look at MiniMax Group Inc.’s battered stock, as optimism grew about the Chinese AI lab’s low cost-driven innovation and resilience against US curbs.",
-          "url": "https://www.livemint.com/market/minimaxs-new-model-sparks-valuation-rethink-with-150-rally-11797480258065.html",
+          "title": "Atomberg IPO allotment status check online by PAN number on NSE, BSE, MUFG Intime website; massive 132 times subscribed",
+          "summary": "Atomberg Technologies’ IPO allotment has been finalised. Investors can check their status on the NSE, MUFG Intime or BSE websites using details such as their PAN, application number, client ID or bank account number. The issue was...",
+          "url": "https://www.livemint.com/market/ipo/atomberg-ipo-allotment-status-check-online-by-pan-number-on-nse-bse-mufg-intime-website-massive-132-times-subscribed-11797504322119.html",
           "source": "Mint",
           "sourceUrl": "https://www.livemint.com/market",
-          "publishedAt": "2026-12-17T07:14:24.3955892+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
+          "publishedAt": "2026-12-17T18:24:55.5540556+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
           "relativeAge": "Just now"
         }
       ]
@@ -442,32 +442,21 @@ window.DWAITH_TIMES_EDITION = {
           "sourceUrl": "https://www.livemint.com",
           "publishedAt": "2026-12-17T03:58:38.0000000+00:00",
           "publishedDisplay": "17 Dec 2026, 09:28 AM IST",
-          "relativeAge": "3h ago"
+          "relativeAge": "14h ago"
         },
         {
           "id": "dt-story-29",
-          "title": "Gold, silver prices today: MCX gold rate in India near ₹1.26 lakh, silver around ₹1.5 lakh; what next for investors?",
-          "summary": "Gold, silver prices today: The MCX gold rate today opened with an upside gap at ₹1,26,358 per 10 gm and has been sustaining above ₹1,26,000 levels after closing below ₹1,25,000 on Wednesday",
-          "url": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-mcx-gold-rate-in-india-below-rs-1-25-lakh-silver-below-rs-1-5-lakh-what-next-for-investors-11797474750489.html",
+          "title": "Gold, silver outlook December 2026: Bullion rebounds as dollar rally stalls - Can precious metals end the year in green?",
+          "summary": "Gold and silver rebounded on December 17 as a softer US dollar and weaker rupee supported prices. MCX gold rose 1.35% and silver 2.75%, though both remain below January levels.&nbsp;",
+          "url": "https://www.livemint.com/market/commodities/gold-silver-outlook-december-2026-bullion-rebounds-as-dollar-rally-stalls-can-precious-metals-end-the-year-in-green-11797506736258.html",
           "source": "Mint",
           "sourceUrl": "https://www.livemint.com/market",
-          "publishedAt": "2026-12-17T07:14:24.3962197+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
+          "publishedAt": "2026-12-17T18:24:55.5490552+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
           "relativeAge": "Just now"
         },
         {
           "id": "dt-story-30",
-          "title": "Gold price forecast: US Dollar at 21-month high, Fed rate hike bets rise; what's next for yellow metal rates? Key levels",
-          "summary": "Gold price forecast: Gold prices rebounded on MCX after a sharp fall in previous session, even as a strong US dollar increased bets on another Federal Reserve rate hike. Can bullion sustain its recovery, and what key levels should...",
-          "url": "https://www.livemint.com/market/stock-market-news/gold-price-forecast-us-dollar-at-21-month-high-fed-rate-hike-bets-rise-whats-next-for-yellow-metal-rates-key-levels-11797477136080.html",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com/market",
-          "publishedAt": "2026-12-17T07:14:24.3938880+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
-          "relativeAge": "Just now"
-        },
-        {
-          "id": "dt-story-31",
           "title": "Gold, silver, copper prices forecast 2027: Why metals fell in 2026? Likely to remain volatile? Experts' views",
           "summary": "Full report published by Mint covering Bullion, Base Metals & Industrial Commodities developments and market implications.",
           "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeGstbDBGdDdORHNpR01aaF9fZzBSNmJMbnFUUnQtWFYtdWNIM3JBX3BVeENJMkZSeXplU3U0czBUcDROM3NLUGpGNHN5UmUwcTBZc0Q4eUQ1V2tmWlNXWHYyTzBEX2tMWDFkTG9CSGNldVJpMTljX1BHTTk2SnI0OGdRdmxEVjZVN0tfN09NMW5nLVB5SzdTVHVrRElBdGczU3BaOHlIejNzMlk4NGI2NExyQmg1RWVGVkViM3BSRVkzaDF5Y05LVWt3TTdxaHlSeDNPempMLVc5V0ExTlpYalFEckVvUVluQkc5eHJkaUMtUmI3N0I2b3dmQdIBgAJBVV95cUxOcEVsYXgzclRsYU1mSklyRjlZRERHd25ZT2Q1MzlXZ0o0eUxQazVFMW5RQ3k1M21xOXBkTWlKeUFyQ3dzdTRrcUV4U1NLaDdra09KNnNFVVpWTnRPdktEWGRnbS14dnlmWDFXSmZtd1Z1R2FnWnN0WjNOMlBQTFNfOUx6akR3RTlGeUJrTlB2YXpaWGF0Z3BNYUVQcTJsSFFRTVItU2owVFNDbWtLSl90TXdxMXVnaTEyN1JURzQ3S3BSaUx1RXpfeVNyUnhOTmxYWGxJZ2hhcEFKdW5JVWxjQTlqQVFtT3VyOVd4VlJiXzFxT01wekk4SGYzQlVTUHpL?oc=5",
@@ -475,10 +464,32 @@ window.DWAITH_TIMES_EDITION = {
           "sourceUrl": "https://www.livemint.com",
           "publishedAt": "2026-12-16T09:27:09.0000000+00:00",
           "publishedDisplay": "16 Dec 2026, 02:57 PM IST",
-          "relativeAge": "21h ago"
+          "relativeAge": "1d ago"
+        },
+        {
+          "id": "dt-story-31",
+          "title": "Silver price prediction: MCX silver close to ₹1.52 lakh; can rate reclaim ₹1.60 lakh or slide towards ₹1.40 lakh?",
+          "summary": "Silver price prediction: The MCX silver rate today climbed over ₹4,000 after depreciation in the Indian Rupee, and the US Dollar",
+          "url": "https://www.livemint.com/market/commodities/silver-price-prediction-mcx-silver-close-to-rs-1-52-lakh-can-rate-reclaim-rs-1-60-lakh-or-slide-towards-rs-1-40-lakh-11797504476559.html",
+          "source": "Mint",
+          "sourceUrl": "https://www.livemint.com/market",
+          "publishedAt": "2026-12-17T18:24:55.5521590+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
+          "relativeAge": "Just now"
         },
         {
           "id": "dt-story-32",
+          "title": "Gold, silver prices today: MCX gold rate in India near ₹1.26 lakh, silver around ₹1.5 lakh; what next for investors?",
+          "summary": "Full report published by Mint covering Bullion, Base Metals & Industrial Commodities developments and market implications.",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPaUhyTGlMSkJEQVdTV1hBdFVsXzFxLTc1eUlTVGppdm50dUJIYi1wUzhhdmxCYU5UZXZHZ3ZYbWIzaFhHbUZITXZiRENhVWJQM2dsc3diNmhicEk0T0REbUl4TWJGT3hxNVowREFGejlOZ0pxb3k2OFVnZ0lMM0ZEVm5xelNsRF9fT3F2R0RpdXQ2QVlQRjZ4ekVyRDk1S2ptWnVMYUdjRkJ0NGlPUHZ5d3hwZTFDNnNhWEZBdWVDZHRZS2lfZ1c0dXZSUm1fSkF3dDVJS21YdzVoWGRnRzh2RUprdU44bDVOdm55dk5VWWlteFlJcllSUW04TmUwUFl4c2NPTHVfcW81UTVwVzFPYkx4a9IBmAJBVV95cUxNSzVIOXZfTVFHLWFaejQxQmdrblF2NEF6YzlpRDhKdS1ReXFBcjhjVXFOaURuakVaMDZpdTlYcmhndjZqZFVPc2lzakFBanZqb2J3U3NiQ185a1dtdFpLTUU3MGZPaWxhOTQtek1YeVZqSm9IYjhpcjRSY2hEUU9qUHJ3QXNWS1NVclpfWGY4OW1LUE5GeThQdGdVRi16LWZNZi1xcUtXb1RWVEFaUFgtQU1HejFUdWI3THNIRGxXMGRKc0U4b0x0TFdkNUJXd0k0T0VZc0RiZFZfYzM1QlU5SjVFMXBUYm1ka3FnRDNua1pOdVFVT0ZWODVZMkg1ZERlLWRKTGwwLS1hWHpTMDBUZDJVMjBVdnZv?oc=5",
+          "source": "Mint",
+          "sourceUrl": "https://www.livemint.com",
+          "publishedAt": "2026-12-17T03:26:29.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 08:56 AM IST",
+          "relativeAge": "14h ago"
+        },
+        {
+          "id": "dt-story-33",
           "title": "Gold, silver prices tank 30% from all-time peak in 2026, but Indian gold ETFs buck the global trend. Here’s why",
           "summary": "Indian gold ETFs attracted over $1 billion in November inflows, outperforming global peers as lower bullion prices encouraged bargain buying. Gold and silver ETFs together received over Rs 18,000 crore, amid rising fund manager interest...",
           "url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-silver-prices-tank-30-from-all-time-peak-in-2026-but-indian-gold-etfs-buck-the-global-trend-heres-why/slideshow/136791230.cms",
@@ -486,32 +497,10 @@ window.DWAITH_TIMES_EDITION = {
           "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks",
           "publishedAt": "2026-12-16T18:07:05.0000000+05:30",
           "publishedDisplay": "16 Dec 2026, 06:07 PM IST",
-          "relativeAge": "18h ago"
-        },
-        {
-          "id": "dt-story-33",
-          "title": "Gold holds steady as markets assess Fed rate outlook",
-          "summary": "Gold steadied after a two-week low as a stronger dollar and rate expectations pressured bullion. Spot gold held steady, while US futures rose after the dollar reached a 21-month high. Retail sales were flat, but spending elsewhere could...",
-          "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-assess-fed-rate-outlook/articleshow/136806777.cms",
-          "source": "The Economic Times",
-          "sourceUrl": "https://economictimes.indiatimes.com/markets",
-          "publishedAt": "2026-12-17T07:31:09.0000000+05:30",
-          "publishedDisplay": "17 Dec 2026, 07:31 AM IST",
-          "relativeAge": "5h ago"
+          "relativeAge": "1d ago"
         },
         {
           "id": "dt-story-34",
-          "title": "Gold, silver prices today: MCX gold rate in India at ₹1.26 lakh, silver near ₹1.49 lakh | Is it a right time to buy?",
-          "summary": "Full report published by Mint covering Bullion, Base Metals & Industrial Commodities developments and market implications.",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMmRleVBTbDFHNHh2T2x1Yk1hRE1MQ0VGc2ZjZGkyRXFERUNCeTFzQWs5ZDdvaUxLUi13cWpTdDNTQjd6eHZYNmlwM1FsRlFVS0NwU3RBMWV5NnltYXl2T2dESmxiZXNaVXFhYWdKS3ZvOGp5TW1EdU5OdkdLWjdVa3U5bWtiWVFSQVhjZGNqN2tKdWJMblIxWl95WDN5LXZkMVpNWF81TWN2Sm1CUXV6OW4zZm9DdG5reWx4ODc0SlktNm1FZlJIWllFNzdhTDZYQU5FVU1TTXNBUlNnSGJCODBHZng2UEFIU3JhMnRaR01OcGlla1hIUE9WTndWRkN0YTk3TGlvaXZtQdIBjwJBVV95cUxNb3ZkajJ4ZjR6OUQ2UVFMNnY0SUhuOEtsak9PY2c0b1NrWkp6TWxCU1ZOUzdjVGlIcTdaTWlSZEIzWXBwWFhpNTJtbmlpaE41ajJ5Vlh6al9ZTFBlRVdUemFNQmV1RVREWTlTVkp4RE1LRXhLODNsUEpZbklYZ05NbWdhME1yWjV0SEFwNkdiVl9tZVFCOUFRbloyZDBaQlFycDBrdWNiX2N4V1o0eVFJZjJBcWVBNncxOFFoblRham5aMjlFUDcyX0Z2b2hiS0x6STVWRUw2Z0owUUZubVAyUzdRLUtJemlTVWQtT3VjOEJyLVllTHB3Y2lQVHAzM3YzTjc3YjFCWXJWdDN1STh3?oc=5",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com",
-          "publishedAt": "2026-12-16T10:31:54.0000000+00:00",
-          "publishedDisplay": "16 Dec 2026, 04:01 PM IST",
-          "relativeAge": "20h ago"
-        },
-        {
-          "id": "dt-story-35",
           "title": "Gold and silver price today, December 17: Check rates of 24K, 22K gold in Delhi, Mumbai, Kolkata other...",
           "summary": "Full report published by Moneycontrol covering Bullion, Base Metals & Industrial Commodities developments and market implications.",
           "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQaU45anIyQlFKVVR0STVJQTR0clUzS3NuaXdFQUNQMkVNMVVlaXlzWGVwN0tidnlVMzluOHFfTkRxdjc1bm5sanJVRUo3Uk1zN1ZPNng1TDJfdGt6TUZKWE1qbVZKakt5RUZJWHBWbnpMV2F1a0E2cTJ5N1YtYTg1QUxPejIyMGpNME1teDg1Mk9uR1hWQ0dKaHh1TW1GZGJ3bTlTcWFGLUh6VERHT01wUG43MV9ib01EZDNoemtlMzJGd2FUeVZucUlqR1ZBc1I2eEJSMnlYSmdxS2RTWGZnZGdHS28xMUF2Y2lxaDRGZ25pUEtJVHVxcVdOak8xLVZ3WkZOOFA5LWtXd9IBjwJBVV95cUxQX3prRmtvWmVfNmNPNHNkS09JWjdnamJwZlBXNFdjTlR0Y0lPVTJmX0Rub2JXcUdvd3VwdXFzeEVsampUakNDOFFUZ3lFcFRFWWZZOWMzZ0VBTFROdkVFb3lqS2dNcWdVdEhlNVoweWlTejVTQ0NKSVpzM0s3eUVhMVRUdW9sU1FfaFR1NkZ5amlvWFl3WGx1VmFDb19YeTEwMm9LMG1lRjQ4ZW00TGNnM3BQZVBJRTZZeU8zTHNLYjFMMlZqYW9BcTRnN0phazdoTzh0dEFJLU9OQ2FELUlUWWE4QzZuOG9IRlo4dDFQQUZSQ3VjMUtlc3V1Z3NhQk9yU1VXckIzejJVVmJtaXlN?oc=5",
@@ -519,18 +508,29 @@ window.DWAITH_TIMES_EDITION = {
           "sourceUrl": "https://www.moneycontrol.com",
           "publishedAt": "2026-12-17T02:05:23.0000000+00:00",
           "publishedDisplay": "17 Dec 2026, 07:35 AM IST",
-          "relativeAge": "5h ago"
+          "relativeAge": "16h ago"
+        },
+        {
+          "id": "dt-story-35",
+          "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
+          "summary": "Full report published by Reuters covering Bullion, Base Metals & Industrial Commodities developments and market implications.",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
+          "source": "Reuters",
+          "sourceUrl": "https://www.reuters.com",
+          "publishedAt": "2026-12-17T14:30:38.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 08:00 PM IST",
+          "relativeAge": "3h ago"
         },
         {
           "id": "dt-story-36",
-          "title": "Gold, silver slide up to 2% on MCX amid rising US Fed rate hike bets: Gold Silver Prices Live Updates",
-          "summary": "Full report published by The Economic Times covering Bullion, Base Metals & Industrial Commodities developments and market implications.",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136777005.cms",
-          "source": "The Economic Times",
-          "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks",
-          "publishedAt": "2026-12-16T09:12:00.0000000+05:30",
-          "publishedDisplay": "16 Dec 2026, 09:12 AM IST",
-          "relativeAge": "1d ago"
+          "title": "Gold ETF vs Gold mutual fund vs Physical gold vs Digital gold: Which is best investment for 2027? What experts say",
+          "summary": "Full report published by Mint covering Bullion, Base Metals & Industrial Commodities developments and market implications.",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxORlpiQkdKR0V6NjRmLTFrcXBoYjZjeTJBWDEtTmxwZVNsbkswZ1VicEJ3NWtUbDhxR0ctYTBnaHVFNlRoQi1ISVlIWWtGVzdVLW1nOC1vWXJWNUU2SGlzaUJ4S19yazFtcExLaHF2X1huSlZMN0Zob3ExT2Jyd0dFaDN6NU1JS0hIeG9MRDFhWWgtQ1AwSmZCY3hhLU5kRUwzUUlhRmNKaWl3c1o3cFktUXBCMUk2Y1Q0QjUwbS1DX2J1Vk1UaEc5MkZVUDVUOFNEclNvdEpvd2MyVHk3M2lyQUNueWpYZGprdmFHRTAwUFI1a0x4RmwyMHYxSkYwTEZSQXVRQTE1V2tQTHVD0gGSAkFVX3lxTE5MNlZQQUJRUnNkOWFTek41Q2RfUEFNUXNBVWxuZjlEc09pQkhSS0NyRWZVT2dHWTliNTlYYmxZY2VUSWw4dHhNMU16SERMNEhMeW52aDhCRjRiSWdaVnFySGYyUW91V1N2NkZ2OUVDZExfanA5YURsSXE5eS1GUHBIZ2F3ZHc4UkpWeWluR3B4Y3VnNFVmTDFyTkdWejcyNWYwcWdDVDR6U2pyWl9nd1EwNFlxbzdYTXU0YTFMeF9sZGZxMFEwZk40ZXRIaS1kQkhfcFFVTU0tQ0tQRF9NT2hIZVdPZW5DME5fS2p5Uk1ndE9qYnp4Snl4NGhWS1Y0TUpfZnNncjdVOGItaUdvV3otMkE?oc=5",
+          "source": "Mint",
+          "sourceUrl": "https://www.livemint.com",
+          "publishedAt": "2026-12-17T07:47:56.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 01:17 PM IST",
+          "relativeAge": "10h ago"
         }
       ]
     },
@@ -549,29 +549,29 @@ window.DWAITH_TIMES_EDITION = {
           "sourceUrl": "https://techcrunch.com",
           "publishedAt": "2026-12-17T04:53:24.0000000+00:00",
           "publishedDisplay": "17 Dec 2026, 10:23 AM IST",
-          "relativeAge": "2h ago"
+          "relativeAge": "13h ago"
         },
         {
           "id": "dt-story-38",
-          "title": "The unfolding Jensen Huang scandal: a timeline",
-          "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
-          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+          "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
           "source": "TechCrunch",
           "sourceUrl": "https://techcrunch.com",
-          "publishedAt": "2026-12-16T20:40:00.0000000+00:00",
-          "publishedDisplay": "17 Dec 2026, 02:10 AM IST",
-          "relativeAge": "10h ago"
+          "publishedAt": "2026-12-17T14:30:22.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 08:00 PM IST",
+          "relativeAge": "3h ago"
         },
         {
           "id": "dt-story-39",
-          "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-          "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+          "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+          "summary": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library.",
+          "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
           "source": "TechCrunch",
           "sourceUrl": "https://techcrunch.com",
-          "publishedAt": "2026-12-16T19:13:34.0000000+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:43 AM IST",
-          "relativeAge": "12h ago"
+          "publishedAt": "2026-12-17T17:00:00.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 10:30 PM IST",
+          "relativeAge": "1h ago"
         },
         {
           "id": "dt-story-40",
@@ -582,54 +582,43 @@ window.DWAITH_TIMES_EDITION = {
           "sourceUrl": "https://techcrunch.com",
           "publishedAt": "2026-12-16T22:40:04.0000000+00:00",
           "publishedDisplay": "17 Dec 2026, 04:10 AM IST",
-          "relativeAge": "8h ago"
+          "relativeAge": "19h ago"
         },
         {
           "id": "dt-story-41",
-          "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-          "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-          "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+          "title": "Marathon Fusion wants to build a gold-spewing power plant, but first it plans to treat cancer",
+          "summary": "Marathon Fusion is pivoting to become a \"full-stack\" fusion startup. But to get there, it'll need a profitable market for its devices.",
+          "url": "https://techcrunch.com/2026/12/17/marathon-fusion-wants-to-build-a-gold-spewing-power-plant-but-first-it-plans-to-treat-cancer/",
           "source": "TechCrunch",
           "sourceUrl": "https://techcrunch.com",
-          "publishedAt": "2026-12-16T18:00:00.0000000+00:00",
-          "publishedDisplay": "16 Dec 2026, 11:30 PM IST",
-          "relativeAge": "13h ago"
+          "publishedAt": "2026-12-17T16:00:00.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 09:30 PM IST",
+          "relativeAge": "2h ago"
         },
         {
           "id": "dt-story-42",
-          "title": "Ramps valuation soars to $78 billion as investors bet big on AI fintech",
-          "summary": "RAMP-FUNDING:Ramp's valuation soars to $78 billion as investors bet big on AI fintech",
-          "url": "https://www.livemint.com/companies/ramps-valuation-soars-to-78-billion-as-investors-bet-big-on-ai-fintech-11797447201525.html",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com/companies",
-          "publishedAt": "2026-12-17T07:14:24.4726865+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
-          "relativeAge": "Just now"
+          "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+          "summary": "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.",
+          "url": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishedAt": "2026-12-17T15:00:00.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 08:30 PM IST",
+          "relativeAge": "3h ago"
         },
         {
           "id": "dt-story-43",
-          "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
-          "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
-          "url": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
-          "source": "TechCrunch",
-          "sourceUrl": "https://techcrunch.com",
-          "publishedAt": "2026-12-16T17:17:57.0000000+00:00",
-          "publishedDisplay": "16 Dec 2026, 10:47 PM IST",
-          "relativeAge": "13h ago"
+          "title": "Noida startup spends ₹1.5 lakh on Delhi Comic Con stall, clocks ₹2.5 lakh sales — founder’s blunt tip for Indian brands",
+          "summary": "Breaking down the two-day offline bet in an Instagram video, co-founder Anany Shukla noted that while sales outpaced event costs by nearly ₹1 lakh, the real payoff was watching buyers respond to the products in person",
+          "url": "https://www.livemint.com/companies/news/noida-startup-spends-1-5-lakh-on-delhi-comic-con-stall-clocks-2-5-lakh-sales-founder-s-blunt-tip-for-indian-brands-11797523241434.html",
+          "source": "Mint",
+          "sourceUrl": "https://www.livemint.com/companies",
+          "publishedAt": "2026-12-17T18:24:55.7693920+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
+          "relativeAge": "Just now"
         },
         {
           "id": "dt-story-44",
-          "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-          "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-          "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-          "source": "TechCrunch",
-          "sourceUrl": "https://techcrunch.com",
-          "publishedAt": "2026-12-16T15:54:58.0000000+00:00",
-          "publishedDisplay": "16 Dec 2026, 09:24 PM IST",
-          "relativeAge": "15h ago"
-        },
-        {
-          "id": "dt-story-45",
           "title": "30 Startups To Watch: Startups That Caught Our Eye In November 2026",
           "summary": "AI, deeptech and advanced manufacturing took centre stage in India’s startup ecosystem last month, while concerns around cybersecurity, data governance…",
           "url": "https://inc42.com/startups/30-startups-to-watch-startups-that-caught-our-eye-in-november-2026/",
@@ -637,7 +626,18 @@ window.DWAITH_TIMES_EDITION = {
           "sourceUrl": "https://inc42.com",
           "publishedAt": "2026-12-01T11:19:55.0000000+00:00",
           "publishedDisplay": "01 Dec 2026, 04:49 PM IST",
-          "relativeAge": "15d ago"
+          "relativeAge": "16d ago"
+        },
+        {
+          "id": "dt-story-45",
+          "title": "Lovable now lets you vibe-code native iOS and Android apps",
+          "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+          "source": "TechCrunch",
+          "sourceUrl": "https://techcrunch.com",
+          "publishedAt": "2026-12-17T18:09:35.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:39 PM IST",
+          "relativeAge": "15m ago"
         }
       ]
     },
@@ -649,102 +649,102 @@ window.DWAITH_TIMES_EDITION = {
       "stories": [
         {
           "id": "dt-story-46",
-          "title": "SEBI warns PNB officials for insider trading lapses, contra trades",
-          "summary": "Full report published by ET BFSI covering SEBI, RBI Directives, NCLT, Taxation & Investor Compliance developments and market implications.",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZTlCYmhOTkF1SHVWSGg4NnhWbjVLRUN6RVlhaXpkSjVpXzgwZUhtTHlNNFAxS0dmMHVSdjBLdDdoS1VqS3pybmFaMmZEOGhCcThuUk5qUDNDVVhjV2J0TU9hN29kcmVMMGpjT3RCbWx1SUduZG8tS3VIZW1kV3lPd3hTc3htdm11QXN2ZXZqQU5CcTRHdk9UYnd3ZzNWb1ZpdVpzN2t5cHhQU2loSVd0VlQtN0ZhWVJxN29BQ3FtcVplRU5f0gHKAUFVX3lxTE00RUl6YWk5dm1kOWFjUXRkMkcxYVltU3ZNUXk0X05md3BRdktublZvdHU1V3FNSGxic0twb1ZUY3hlSXk1TXF3Qi1DYkdEU2ZHSHZUX1ZpeHZrSGkwaE53N3RvQ21XOC1SM3FtNjZJMEw3MnhlWEgtVFBFNXk3a0lFMVV0U3Jod1pUUkZrU1dHTGczdHZyMVVvU012ZFNFZFBma2J1MHNpT1JQcGlub3dwTFZqT2pseDkzYmRVeTZva280Q2hXbHhjX1E?oc=5",
-          "source": "ET BFSI",
-          "sourceUrl": "https://bfsi.economictimes.indiatimes.com",
-          "publishedAt": "2026-12-17T04:21:31.0000000+00:00",
-          "publishedDisplay": "17 Dec 2026, 09:51 AM IST",
+          "title": "Aavishkaar India Micro Venture Capital Fund settles Sebi case; pays Rs 10.87 lakh",
+          "summary": "Aavishkaar India Micro Venture Capital Fund settled with Sebi after its scheme, expired in August 2019, was liquidated and distributed only in July 2024. It paid Rs 10.87 lakh to resolve alleged violations without admitting or denying...",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/aavishkaar-india-micro-venture-capital-fund-settles-sebi-case-pays-rs-10-87-lakh/articleshow/136826063.cms",
+          "source": "The Economic Times",
+          "sourceUrl": "https://economictimes.indiatimes.com/markets",
+          "publishedAt": "2026-12-17T21:03:25.0000000+05:30",
+          "publishedDisplay": "17 Dec 2026, 09:03 PM IST",
           "relativeAge": "2h ago"
         },
         {
           "id": "dt-story-47",
-          "title": "Rbi+sebi+irdai+accessibility+compliance",
-          "summary": "Full report published by ET Government covering SEBI, RBI Directives, NCLT, Taxation & Investor Compliance developments and market implications.",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeWF0MnZYLVhCdlB4MGRlTDJ5NDZRcTlBaFNoQjV6bTAwUVd2R3dMX1NGSnlhd28yckFyZzdqZEtBZk54VG94TVltbXpfdUtDZEJSb2U2alBnOGxxRzVtV3Z3cUMyVEZCWVo1SjlKOUhRd0F1dkdMbjY2UmJVWk9hYXNCaGRfeWRwWUtHdXB0ekVZY3FPSEE?oc=5",
-          "source": "ET Government",
-          "sourceUrl": "https://government.economictimes.indiatimes.com",
-          "publishedAt": "2026-12-16T11:59:05.0000000+00:00",
-          "publishedDisplay": "16 Dec 2026, 05:29 PM IST",
-          "relativeAge": "19h ago"
+          "title": "SEBI warns PNB officials for insider trading lapses, contra trades",
+          "summary": "Full report published by ET BFSI covering SEBI, RBI Directives, NCLT, Taxation & Investor Compliance developments and market implications.",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPODg3R1piX0RBaGp2a2RQYUJObTA2ZDRxMUYwNTl3NFA3NDJ4N19xdTZaeFhOTDd3ek55bFpVTXc5VFV0T1gzVnRaa244aDB4NG9oczNnNHotNE9BSmk1ODZQdnc1bFJqZ21QX2g2ZGV3anZ6Q2xqV3I3N3FxNEp6RTBqS3M4MWYySnlETDk0bGpoS2hpSU1xdUZaQVFFU20weEFXU1Q3alcwSG9DaDlNQ0RtWUlFUkdjQTZKSGJoYVl6U2hX0gHKAUFVX3lxTE9GQWpneWRPNENpVmlKbksySHBBNHU5bmNrVVNJaF9lME5yWGpTQXNyZEpzem1xXzZiOTEtdzdVRjM1Y3lONnU1YkVBYkY5QVBHUUFpSmkxcjVSYWdQY0ZyVWZ1WkQ5TVRtTDd3SkxMZWdUaV9Mb0RGcUVpWUhaSThFNl9ZWTNyV0EwbEo1THQzYWNYWDBxVDBDUFRFVW1HTUJ6R01TSEZ1QWRDWWRPd3NHeVRNNHpfNGVKRkZpcFpnREFLeldtNTJPMFE?oc=5",
+          "source": "ET BFSI",
+          "sourceUrl": "https://bfsi.economictimes.indiatimes.com",
+          "publishedAt": "2026-12-17T14:13:01.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 07:43 PM IST",
+          "relativeAge": "4h ago"
         },
         {
           "id": "dt-story-48",
-          "title": "SEBI issues advisory asking regulated entities not to publish or promote IPO GMP",
-          "summary": "Full report published by ET LegalWorld covering SEBI, RBI Directives, NCLT, Taxation & Investor Compliance developments and market implications.",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMG5SVEhvX0JpRkNkWDB5b0tMdlBlOFlwc2I3Z1NxaUVXaWhmOXI4d2U5NF9WdjBoekhHb3BScVVIRkdmbU1rMGxDeWxMNVJxcWlGUHBUS3ZrSTB0bmluM1BSbWw2RXk0NFQwYnVJblpDNFBGaXJEcU8zQk9BdWk2RG9abGlWYVFWS0drUU9UVWhpWHVYOEJhdWFWVUItY2hvM3JIZDdIMHRobDNlTmJ2MzNwM0RxNVBYa3J2VnExTnV2OUZwZmE3M0hUY2picmV6d2tGUjJsbE5OUXRPWVR1Q3Znb9IB6AFBVV95cUxNTkJFMnQ0Q3ZJeGRXSmlPRjBCekthN0toNFI5WHVQOWIxWmVKSG1JX0JlTmtHLW9wZTVQaVZkNG1ib2packJmd1hqNDJLYW9WcnlTRC1VTkhZTnlsVURHdHRlR0RfXzRtN0RzQlpZZERrbXMzdTJCdUxOYTN4ZUo1endTYTA5YVBMN25scXl0dmdNajlaaFF6cVpjdEZMWFItTmZBQ2wtNlZWcjM3N1dieVBHbThtSllQU2dLVEd4djBITWtfdGtvTWtiZ1Fkc3F2U1BJY09hcmZYb0FNZ0p4eW1ZbUE0VzBx?oc=5",
-          "source": "ET LegalWorld",
-          "sourceUrl": "https://legal.economictimes.indiatimes.com",
-          "publishedAt": "2026-12-16T20:19:24.0000000+00:00",
-          "publishedDisplay": "17 Dec 2026, 01:49 AM IST",
-          "relativeAge": "10h ago"
+          "title": "SEBI warns former PNB CFO over insider-trading lapses and flags contra-trade violations by six officials",
+          "summary": "Full report published by cfo.economictimes.indiatimes.com covering SEBI, RBI Directives, NCLT, Taxation & Investor Compliance developments and market implications.",
+          "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPOGtLM0JSWGJhN205Wm9SS1RYRjkwaEEwR3phN094WGFwTTEySmNmcXhhN2tjM0drRS1SS29oOHlQWjZrWjZCaGZ2eFNHRmRadlBFOUJ3UDY0Tzd5V21RaFdYb0VVU2NfVmFuWDRtRi0xTE1aN21waE5wTU11MmQwMnRNSmJCWk9Db2I0emVaQkFPZFNCLUZnZnVVenQ5R2hod2ZwRmM2ZjNrQ2V0c0MxZDdPSDUxWUt3QWRLMEs1dThTM2F0bEVTRUNQOHc5dkh4eU02WTl4Uk5wR2NrbTFoU1VFbWE3MEg4OUgxVVNVSjlpNWFpRlRWVkpIM1RLS3ltZEN5WllpUlJPRlJSQWtqNWdaWDR0QdIBmwJBVV95cUxPWmI0M0J5Yml6RTJHc082U3ZsTnJlT2pLQU9ILTZPLXZTZThYV3FuNmUtT2w5QWYtajc3b3ZhZGpaYzVPaG1SMnlsb2RpSlpXU3d4dThleU5UV0l5YU5WR0oxQkgxRC1HWmhacnJhNVhjODBPYUVzQ0VlaU85anNuQy1LQU9qTEYtS3BvU3E1N3piRTlMSzVEV3FUQUEzME1fdUxreGZ2N2ljZEEwaWlHS1pEb2g3bVJSb1dJQ1pzUVdsTk9hanlCOC1FelpWQm1mcF9OekFkWExfTzJqMGlBTnc1MjNWWmNHdTRzZVZwUVdfWVN1X1U2Y0dBd29fUFlPQXY4T0RGU2psYXFidXhqb29BdzlNaXpUbmJV?oc=5",
+          "source": "cfo.economictimes.indiatimes.com",
+          "sourceUrl": "https://cfo.economictimes.indiatimes.com",
+          "publishedAt": "2026-12-17T13:47:49.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 07:17 PM IST",
+          "relativeAge": "4h ago"
         },
         {
           "id": "dt-story-49",
-          "title": "Sebi updates gold receipt norms; Svatantra Microfin IPO subscribed 37%",
-          "summary": "Full report published by Business Standard covering SEBI, RBI Directives, NCLT, Taxation & Investor Compliance developments and market implications.",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRnExTEdKR0E2Wlk1ZGlCUWZnZnZBcGJDbmx3clh4TGpQaDFNbmJlNDZ3eldNcWZiZ2JiM0YwUU1qMzBMTXFLQ04zUVhZREVXdlI3bU9DcUlSU0dvbjRXdjB5d2E5Z3c4RnM1eEY3V3doejRNczlLZFF2b3l1RFJ5MjE0aEFocHlHQ1VpaVpWUGdVeW1lbS13U2l6ZjNHYURTa09MU3FhS3I3U0ZxMTZNMnc4LVUwQk1INE5HWVV3VHlHSXFPNTZCZG5Ic2k2cDh60gHWAUFVX3lxTFAwZ0Z0WVdIUmpCMjF3QnRUQlNmWHlwQXdfUXVORDBXUWJscEMwd0RYd3kzMzhRS25QNjBpUlRGUkRKRDhCNEZlcDhPMy1uNXZ6WXlWRk1EZW1lXzl1UVNmYWVfZmZIZU1IU1JVUU0zQzJMcGUxQWRJNkl1RDdLWWk4WkZUUG5lRHY0dndXdHdJNDk5R1NYU0JhWFVpS1FhVzFXbTZPZXRlNmRyMzI5RWROeTJXQTFsZXZPa0tlcWhNYjZKOHNVZkN2VmFIeVFOWFlyMkpLMVE?oc=5",
-          "source": "Business Standard",
-          "sourceUrl": "https://www.business-standard.com",
-          "publishedAt": "2026-12-16T17:24:00.0000000+00:00",
-          "publishedDisplay": "16 Dec 2026, 10:54 PM IST",
-          "relativeAge": "13h ago"
+          "title": "SEBI and bourses tighten norms for listed firms; can suspend trading in entities with weak fundamentals",
+          "summary": "Full report published by ET BFSI covering SEBI, RBI Directives, NCLT, Taxation & Investor Compliance developments and market implications.",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQbFZuQU53RXk3N2lTV3NVUXV6SkZQSm5PYWJ4N1JCNzMyaC1BUm9DRGRZVExwMWRBSFRPTDRkRkRtMk9lVjdHSDBSM2dFbm1uaWlyRnMybjh5Z3pROURZMFNhLXphZmpBX2FSTDh1RVA3M0lsc2RILWdLRDQwWHlHU0dXLUpqeVpMa19KRVBQT0c3WHNra0stdUNUV0xWRTQ0ODJJSDVmQi1EbDBXTzIxNTYwbkNzbXg5THUtQUVlQndLbHZRN0c3Y2FvWHhmLVQ2ZEtGbUhQbXk0VTNvRktfTVVKT1JZcWVHMVJzUmhyWjlUelpmTU5OLXI4MTRDRm1yTlVWY0M1aEwyQllxX2NBTldZUTJxNER5bmVKSHdmNjh5MXowaGZ5VnZsUjVOTndBS1hV0gH7AUFVX3lxTE1XV3ZtVzNpMzdxdGxPR0FhckJCbm1oVkhuSmhjcHR1TEJjU0ZsLXZaU3NjZmRzQnlKa1BKNFdjY2lfY253NzFoa3NFUlJ6QmRwU2tNUmpIeldhcUhfYU1xMENnTHdWeEN2RmFMX2t0dUt1clNsMU40ZHdGOGUxcmJZaWVnZC1ZR3BmTXlWMl9UeXV0ejdzNVkwemJia09rN0xNbUFOeDRUY19uM19hZXdjMzBvTnJHdnFMbmdmT1ZBVU92Ynk3ZmpGVEE3WVJ4cTdsOUJPOTN4TWpEWjFJNlhwZGJNNWxUVkxkdFNRSk9QYmFoei0tUXNNajNZ?oc=5",
+          "source": "ET BFSI",
+          "sourceUrl": "https://bfsi.economictimes.indiatimes.com",
+          "publishedAt": "2026-12-17T10:07:23.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 03:37 PM IST",
+          "relativeAge": "8h ago"
         },
         {
           "id": "dt-story-50",
-          "title": "Sebi asks registered entities, intermediaries to refrain from publishing IPO GMP",
-          "summary": "Full report published by ET BFSI covering SEBI, RBI Directives, NCLT, Taxation & Investor Compliance developments and market implications.",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOT2d0RUEwOUJ0WF9mUnBPZU5GdFhaY3lfZlZTT0EwVExWRUpwUnA2eFozZXEzZEFWT0JxOWlHWTJ3WUZvZDB6T2pUbUNFeE5QOGpSM1dRZThkcnFya0VqQXFFRDhzT091VDdjcENxLXJkeXlTYkR3RkJuUmQ0bUtzNVR5a1VUTUpaWGN0dkw3SlltU0pzQ09CMUZwTlQxY0Nhd1d4OEY1UGZ0SjBNUDB1SVloeDc4UVZDdS1SOGs1OXpkTmlMYi03OEo2WkgzeXhValN0U3E5TdIB3AFBVV95cUxNT3JWbUxKU2FfeEEyajZBeE1Fb2VNQ05xVzVhakxKNi1xcVNNX3JOSG1Pbjg4T193TWdHS3FXV3VSN2RXM3hpdEtGV0NNZlduWUN3bVczdFN5RDIzTkpWYXcyWHN2dTFrcEViVDZYUjZTdnRsa3FpbDRHTDNOQ21ZWGRRd2FmVVJrUUo4N1N4eXdjWVJjSkliMWg5Rm51ajFwdzQ1a2d6Y2ZOcWFBMmt1R3QxWE5zeXlScVp3UDlBYmhIQkhlbWs4TEpnVkhaZG84SDl3eTZFY0FYeWZq?oc=5",
-          "source": "ET BFSI",
-          "sourceUrl": "https://bfsi.economictimes.indiatimes.com",
-          "publishedAt": "2026-12-16T14:10:37.0000000+00:00",
-          "publishedDisplay": "16 Dec 2026, 07:40 PM IST",
-          "relativeAge": "17h ago"
+          "title": "Sebi issues warning to PNB's former CFO over trading norms violations",
+          "summary": "Full report published by Business Standard covering SEBI, RBI Directives, NCLT, Taxation & Investor Compliance developments and market implications.",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYUhnZUxnaU9nSHhPV0lqQkptVmhhaXhPdFBSd1JmdG5HTnRBZFBpdUNMYUUwOW9vSG82TzQyS3BXSHpTYjhlbFNHVTc5d1pkWEVrNDBTWG1ibVY1dVhLNlhjV1hVckJNTDJsNTdseGZ1N0J2bmJMYTBGMmtqcjhJTFB0M3VIREdIU190aGVOSkZLY3QwV1VvcGtwLWNkMHBsY1JtWDR0UWFpSldoSi0zUWVkOFNPckRfNWVaWnVpVHJmdWdFQmUzcm5KeFBKTE5oQ2fSAdcBQVVfeXFMUFpiNm1yVEVVSndERFZCOUNlaGtZaG5kMWZ6X2VmLWhGUW91WGV4Sm1MaUxacGhLbVdBRUdBTTA5NkZ1eU9ObWh2V1FGeUQza2JvTU55ZldyR3pjOTk0SlFhWTNBdnlkUTZXR1l6M0lJRldoMlNfUVZJQ1ZLMEtUOWx6NUNQWmpqOUVIaGRiN2tsYl9mdEpYeGdDTjZTaGkxWjJpOEFrbGN6djA2S2R4cEtDcGlIdFM1elI5LW1ESE81bUotaVQtb1NVZ1Q2S3ZFOHpTSTFoZG8?oc=5",
+          "source": "Business Standard",
+          "sourceUrl": "https://www.business-standard.com",
+          "publishedAt": "2026-12-17T08:51:36.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 02:21 PM IST",
+          "relativeAge": "9h ago"
         },
         {
           "id": "dt-story-51",
-          "title": "CCI approves Bank of America's ₹18,268 crore investment for up to 49.9% stake in Jio Credit",
-          "summary": "Full report published by ET BFSI covering SEBI, RBI Directives, NCLT, Taxation & Investor Compliance developments and market implications.",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS2VJUngxSnBKT3lRUEZodk9qYnpBd2ZranQxUXZ4VmV2cEJPM002a0VuUkI5MDhzY3Y0VWg0ejc2b0MwNXRYaGlQdlhRMTY2RVNRTDJHeHlhbmF1NHphWmliTEcyMG1RajBwSzQ5a19kMXJWM2lnWFpuUG1hbzVNc0NBaEFsYVplXzNDWEEtTEF6Z0Y5WUM4VkpOWkJuc1VpMFVPMUtrUHZtUmZmbGJmQ1lHUGlYSzRyY0V4LWZobWwwMmRVUkJSZ3VTSGJlSGNkNGdMSDlFME15dXVtLXlXS0RB0gHnAUFVX3lxTE1pRGVScUhTaEgwTDR3cHRnLXlSSlNXTk9QVHdiXzBFVFdDS3gyTUpYTE1aR0c3ZGFTMldzMy1ubGRvOTUzQzJEcV9QbWtpVkpERTJiYTBHTUtSVDhDejhoUUdqVzdTR0FzZEYxVldxWDIzS2JCZFFDYUZLSTFGb1hKYXRfdHJlRFNMQ3ByTUwxNDdQRlBicE42X0ZBcEI4aVJuOENlUk1ORVk0WXcwdUxLQ1NjaGsxbFJ4WldYZGkyV1h2cVhOLWV2Z19ZZUR1WEFsR19VbTBRN0d5OGhNR0tBTU1GMWp0Zw?oc=5",
-          "source": "ET BFSI",
-          "sourceUrl": "https://bfsi.economictimes.indiatimes.com",
-          "publishedAt": "2026-12-15T17:50:34.0000000+00:00",
-          "publishedDisplay": "15 Dec 2026, 11:20 PM IST",
-          "relativeAge": "1d ago"
+          "title": "Sebi targets dubious listed firms with trading ban, promoter asset freeze",
+          "summary": "Full report published by Business Standard covering SEBI, RBI Directives, NCLT, Taxation & Investor Compliance developments and market implications.",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWmtEUXpxTEJBLXBxMlV5Q283enRydjB3U2ItOFA1MzNURkVTRktITE8yM1AxSlNqMTE2cTk4bnp1aFJHQkIxWTZJaHgxOXJiY1UwU05GMlJ5V1NFX2RGWXNnb0pxeDdhWGJFLVVhdUs3bVNSY2tQMHlyR0lleV9mWWM5UzFLTkdKRnlPY0x5NGJuQzVkS0dUOWFyZGtiZnB1VERtZV9nQ2c1dXFvQ3JQQkhsRlpzUUNoaXBqRXcxWWxtSEJN0gHKAUFVX3lxTFBuVTNOenhncF9yY2ZBb0tEMUVocTR2UkZFQUFTY2lBNlBmUXcwN3RoTFNTcHdQMFZ5VW9ta0VjclVFZU9mRDVfV1NWblV4dHpFVE9KcTNYVkN3bUhFVnNhdmtKUGFDSGJfWFF6U0d5WlRxeUJ3WDFQSFhyU0hReUx1cmk0Nzc3TlNiSzZEZGhFVmY4M2Vna0h0RDJ4clJuLW1vRExRMl9XdjNjc1d3NVZrNUpSZVJRSjdpaW9qZmRhUXpQenFFNVFocmc?oc=5",
+          "source": "Business Standard",
+          "sourceUrl": "https://www.business-standard.com",
+          "publishedAt": "2026-12-17T08:23:20.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 01:53 PM IST",
+          "relativeAge": "10h ago"
         },
         {
           "id": "dt-story-52",
-          "title": "Sebi+compliance",
-          "summary": "Full report published by ET Infra covering SEBI, RBI Directives, NCLT, Taxation & Investor Compliance developments and market implications.",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SWHZ6M3ZUYVZSUEtValZQRFFvM0tpM09xQnRfSER4ZExmVl80Wm5nU25UQlFzT0tXbnZFNWJCUTRuYTIyTlN3X2lGV0wzcFIzRWhSaXVTbk1JR1F6YThRUmd3b1RhSm1hMV9FV1FvNA?oc=5",
-          "source": "ET Infra",
-          "sourceUrl": "https://infra.economictimes.indiatimes.com",
-          "publishedAt": "2026-12-14T03:49:47.0000000+00:00",
-          "publishedDisplay": "14 Dec 2026, 09:19 AM IST",
-          "relativeAge": "3d ago"
+          "title": "General Remittance Order dated December 17, 2026 against Aditya N Agarwal (PAN: AKTPA4024B) in the matter of Kalahridhaan Trendz Limited under RC No. 9310 of 2026",
+          "summary": "Full report published by SEBI covering SEBI, RBI Directives, NCLT, Taxation & Investor Compliance developments and market implications.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-17-2026-against-aditya-n-agarwal-pan-aktpa4024b-in-the-matter-of-kalahridhaan-trendz-limited-under-rc-no-9310-of-2026_106318.html",
+          "source": "SEBI",
+          "sourceUrl": "https://www.sebi.gov.in",
+          "publishedAt": "2026-12-17T00:00:00.0000000+05:30",
+          "publishedDisplay": "17 Dec 2026, 12:00 AM IST",
+          "relativeAge": "23h ago"
         },
         {
           "id": "dt-story-53",
-          "title": "Sebi's plan to scrap additional disclosure norms for FPIs gets massive support from stakeholders",
-          "summary": "Full report published by ET BFSI covering SEBI, RBI Directives, NCLT, Taxation & Investor Compliance developments and market implications.",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUGZfQ3BFWkc1RVAyaEYzZHdpUWVUZVloMXp3VWo3ZHFCSkxjaWJhYkFfY04xUXU4VDQydi10ZFdzZldwNFdILWhJdXo4V2RwSnpXN3NoQklmdTJ3VGMtWTFieUs3d2dTT0g0S2J0R2swaFY1eEN2WUMtejJyOFY5STBmVU9lNVFKWFdTSDVoUXVraF9GZ1ZWd0FzTVdiZHB2WjRNaGdFdUVIMWMtOTFlZmlIN21NamtEdDhmY3h4QzJqNEtXNGVlOWNpNHE5eVZBYlVLV2xjVThjUVl6YXZlZ09DdXBkZTFfZXVTTNIB8gFBVV95cUxOSUZqUDVZTWRKNnZRU0lpMUIzYVFLWjZMZVZYNWdMQl8zMWpBUXNiV0s1S1hPMGNhbW9FVmR0Zkhaa2ZrQjVrU2QtUWFPcFpKdGZreFNUU01yYVI3a0hCZWNtb1JhLUlnU2hxOV9KcXNrMDJaa0JRNDBCMHd0WTNuY2FJT3FvZDJibU9aT1NMYjRoUmlsNVY5d0JqNVVmUlJ4UzRVVDVFajk4bW9CczFDODJDYnpyNWNhSXRLMVVlalI2LVlLT0VWUFBqOEZmU2JkSUFsT1FvaFQwRlF5dzc1alZ0YkoteEh5UzFQWWhqLXdmZw?oc=5",
-          "source": "ET BFSI",
-          "sourceUrl": "https://bfsi.economictimes.indiatimes.com",
-          "publishedAt": "2026-12-14T12:20:08.0000000+00:00",
-          "publishedDisplay": "14 Dec 2026, 05:50 PM IST",
-          "relativeAge": "2d ago"
+          "title": "Appeal No. 7188 of 2026 filed by Hemant Chhajer",
+          "summary": "Full report published by SEBI covering SEBI, RBI Directives, NCLT, Taxation & Investor Compliance developments and market implications.",
+          "url": "https://www.sebi.gov.in/enforcement/orders/dec-2026/appeal-no-7188-of-2026-filed-by-hemant-chhajer_106347.html",
+          "source": "SEBI",
+          "sourceUrl": "https://www.sebi.gov.in",
+          "publishedAt": "2026-12-17T00:00:00.0000000+05:30",
+          "publishedDisplay": "17 Dec 2026, 12:00 AM IST",
+          "relativeAge": "23h ago"
         },
         {
           "id": "dt-story-54",
-          "title": "Sebi likely to drop additional disclosure rules for foreign investors",
-          "summary": "Full report published by Business Standard covering SEBI, RBI Directives, NCLT, Taxation & Investor Compliance developments and market implications.",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU0s2UFA1SmhFTTJ2SFZ4REtVX1FGdnVlaFhJeTNJbFhDemhEbFk0dE9wRUdvM2g3RHlUbW9FSjFQM3pRVGZLNkVlVE5WVi1EbEM4aUo3aW1HUmQwNFFBYlFzSHU3VUdITGJ3dGs5SHg4WFlJZDloMnl3ZDhCbjZka2dVSUFzTHFDUXcxMDRCQ000bUhmSVJ6elBJajFobG9kUU1SVnJxVXNGY25FODIyV3phbTNBY2pPSDF1NWppMHFnWDJlNVVfbGhXYXU1RWstb2fSAdcBQVVfeXFMUEtHT1EwdllJdkp6b0JKT3lzemFHNWdJRDFadVlMVlRnUllLUTh4VGQxbDM0OWk1SVRUNUdFc05hSkl6VXNBb2R5ZUFaUHdDczBCd25CYVVLcmRHdW1pS0xxa3BSRzFMZmdoNzhCbzZ1VlhsZTRGaTJ2YWNmcW1DcVItZnZMNGxxM3dJenJjNWJfaXMxeUZkZmhxc29jZ3NCMkl2Vzl5X3FjOE1oSkxwcnFjenBzWktsYXZ1UDJHNHpKMjhnUV9wVXprbFNvamw4cElndHlKUWc?oc=5",
-          "source": "Business Standard",
-          "sourceUrl": "https://www.business-standard.com",
-          "publishedAt": "2026-12-14T07:47:26.0000000+00:00",
-          "publishedDisplay": "14 Dec 2026, 01:17 PM IST",
-          "relativeAge": "2d ago"
+          "title": "General Remittance Order dated December 17, 2026 against Sunitadevi Niranjan Agarwal (PAN: ADRPS3295H) in the matter of Kalahridhaan Trendz Limited under RC No. 9311 of 2026",
+          "summary": "Full report published by SEBI covering SEBI, RBI Directives, NCLT, Taxation & Investor Compliance developments and market implications.",
+          "url": "https://www.sebi.gov.in/enforcement/recovery-proceedings/dec-2026/general-remittance-order-dated-december-17-2026-against-sunitadevi-niranjan-agarwal-pan-adrps3295h-in-the-matter-of-kalahridhaan-trendz-limited-under-rc-no-9311-of-2026_106320.html",
+          "source": "SEBI",
+          "sourceUrl": "https://www.sebi.gov.in",
+          "publishedAt": "2026-12-17T00:00:00.0000000+05:30",
+          "publishedDisplay": "17 Dec 2026, 12:00 AM IST",
+          "relativeAge": "23h ago"
         }
       ]
     },
@@ -761,42 +761,42 @@ window.DWAITH_TIMES_EDITION = {
           "url": "https://www.livemint.com/economy/indiaus-trade-deal-which-sectors-will-benefit-from-the-historic-500-billion-interim-pact-explained-11797299578303.html",
           "source": "Mint",
           "sourceUrl": "https://www.livemint.com/economy",
-          "publishedAt": "2026-12-17T07:14:24.5030499+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
+          "publishedAt": "2026-12-17T18:24:55.9260390+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
           "relativeAge": "Just now"
         },
         {
           "id": "dt-story-56",
-          "title": "India–EU FTA: From tariff liberalisation to deeper integration of manufacturing and services",
-          "summary": "Full report published by ET Government covering Market-Shaping M&A, Global Shocks & Structural Shifts developments and market implications.",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSXFUcDBKWEtRM3FSSmJTZnRZd3ZfcW4teVBuNkJQd0gwbVhBRGF6bUdYSmtvQmRUYm9LSjlCeEJ3ZVFWX1RJbTlLZEIwb3FpX2RvbDFNTDhWUDhxS2h3MVRINWlJUHJzRVp4Z1VrWUkxUzR3TVNkc3dpc09xLXpMZ2tHSHJBX2U1eFg3OWx5Mk9lM3RtQWxmWGtXbmdlejluaVMwbzYyVi13M2pBWXZySmx3enRrcndyUHZiTWMwU3ByMlY5TE9PX214aWc5QnVNbEIwLWp2VHNOVjk5TE5lZ2Z2d0R4c3paMVpOcTk0QjY0dTNPczlv0gH8AUFVX3lxTE1uWU1WVkdYdnNTYVE4WEJpQzdvM09uLThnQmlQSTc1dUt3VGIxVmpSMDhpRmhROV9vUzNlaXhpQVZ1Z09mYTktOFBUc3Z6LU9pVzZNcHhlYlNWTEhKUl9MQ21YZmo2QTRodUZxU3VQV24yeDZ6RWQwOF9LejlKZDRzdUFvMnZjX3BqQ204TmE0bHlTZVpFX0ZMdkRwSlVrMmowSndJZ2Exa0xtOGcydFlFVUpDa0RaVDFDeG14cUJZN0g4VjhFOFRtY1JRdVl2a3BIdHhfb1hBYmtWb2ZZeVdBUWJLSV9FQjBBNy1yd3VpU2NMRmlEYldMZzBWXw?oc=5",
-          "source": "ET Government",
-          "sourceUrl": "https://government.economictimes.indiatimes.com",
-          "publishedAt": "2026-12-17T03:25:03.0000000+00:00",
-          "publishedDisplay": "17 Dec 2026, 08:55 AM IST",
-          "relativeAge": "3h ago"
+          "title": "Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints",
+          "summary": "Brokerages recommend Shalimar Paints, forecasting roughly 18–20% upside and citing company developments, market signals and merger potential. Anand Rathi, Centrum, SafeInvex and Lakshmishree feature in the assessments, with targets...",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/brokerage-houses-anand-rathi-centrum-others-bullish-on-shalimar-paints/articleshow/136826842.cms",
+          "source": "The Economic Times",
+          "sourceUrl": "https://economictimes.indiatimes.com/markets",
+          "publishedAt": "2026-12-17T21:08:11.0000000+05:30",
+          "publishedDisplay": "17 Dec 2026, 09:08 PM IST",
+          "relativeAge": "2h ago"
         },
         {
           "id": "dt-story-57",
-          "title": "17% tariff, safe farms, $500 billion goal: Your quick guide to what the India-US trade deal means for you",
-          "summary": "Full report published by The Economic Times covering Market-Shaping M&A, Global Shocks & Structural Shifts developments and market implications.",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/17-tariff-safe-farms-500-billion-goal-your-quick-guide-to-what-the-india-us-trade-deal-means-for-you/freeform/136751904/",
-          "source": "The Economic Times",
-          "sourceUrl": "https://economictimes.indiatimes.com/news/economy",
-          "publishedAt": "2026-12-15T14:14:31.0000000+05:30",
-          "publishedDisplay": "15 Dec 2026, 02:14 PM IST",
-          "relativeAge": "1d ago"
+          "title": "India targets $40 billion in textile exports this year, $60 billion by FY28: Giriraj Singh",
+          "summary": "Full report published by Mint covering Market-Shaping M&A, Global Shocks & Structural Shifts developments and market implications.",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdnM2elZtZzZxTmIzQmxfUFlrZ0pib3AyaVdMVE9LbVRGS3J3dVpONnFWTl9YLUpVNjR0dkhnd1YxRjZ5aUs0eUR4ZldaUjJKYXR1aE1xYVlPSjluNTNRZXE1dVhSX1czXzVjbGcxdlo2S3lfZVJFa3RWbDNfb0haemFUYWxUREQ4WFVnTFkzRUx3Y29WN2hhUnZZdGY5QUNG0gGmAUFVX3lxTE9pV1ltc2w3cVk1OTBrSTg2Qk9FclZBOXBMUXJZMTUzT1FHVkxJcW1GRk05UEhneUs3bDVESmdmSmcxNWlUWnJwUVNSNXQ3eDdwVzJyVGZuYU9xNUFnRGhNci05MHkzZzEwRkRFS2Q4UWNlVFhrQjNoZ3UxamxtRTJaYXNhSnJLTHRZY0NJMTU5ZEVPMUpvRGVJODBFNWJDbGpsVVUwWXc?oc=5",
+          "source": "Mint",
+          "sourceUrl": "https://www.livemint.com",
+          "publishedAt": "2026-12-17T13:28:19.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 06:58 PM IST",
+          "relativeAge": "4h ago"
         },
         {
           "id": "dt-story-58",
-          "title": "Merger News: ITC Infotech acquires 1.67 cr shares of Happiest Minds; separate listing planned - Know ratio; stock impact",
-          "summary": "Full report published by Mint covering Market-Shaping M&A, Global Shocks & Structural Shifts developments and market implications.",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPLURNMnFxN1BydlJUZEFBV3pVUjItdmN0UzNLTW1vb05ncW9zU3RrampQOGN1bFgyNVdZVk85V3ZjS0x1b3ZFbXRMcTRLVnNQV1hCS2JzNV9YcU5XUzVCZXBKcXZaaGlMQTRJRzZKLVZDWE5UUzFWMDdkSzJrbVdMSkI4ZjFaUDJoeDdjaXhlRWd5eTUxSXZOWXZ0LUM0VVhOQmZvc0l4R0lTSzNsZS1vRVd3QWs4ajQzWUZDNFd2U2hYUldJbkR4YVdkZFlYWW1XbmtZZkpuU0FENzhGYjRNT3RCcC1YRk9fWHlCRVFnbHF6ak95YnNLX0VRN19TVEJ6ZjZoazJzMWwxc1VlLWltMjVQSdIBmAJBVV95cUxNSU1oSThZWXdqcWVzY2pHODcwSGlKbHZiS0hhcGpTc0FVSzVaSzhJazh4Wml4S0tZWDFiNUpSR0ZaaVM5cnVmcUpYWTFBemNDckc2OWU4NC1wNTlkMkNLRGZfWnRIdnhKZ01yY1BNN2xHbnlOcGhCT2xrQTAwOTVmZzZqeXNFN0pDY0FVdUQ0OHhwNmhHZU9tR0R2UjR3OVZWUVNJOXBSM1pZX3lGemlvYmNEazNtSjZoeWpiWm1UUnNqMWNrSV9lWjBsU3VsRVFUUkdBOFpxYzMyOXI1clJLaXdzdmVETnRnTGd5NFdJZUFtQ2ZOWXNfeU4xclExYnJ2c3dpRXRCanRtSzBsYTZ5MzhNcjhmZXBB?oc=5",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com",
-          "publishedAt": "2026-12-16T04:59:59.0000000+00:00",
-          "publishedDisplay": "16 Dec 2026, 10:29 AM IST",
-          "relativeAge": "1d ago"
+          "title": "India's Punjab National Bank approves $1.09 billion fundraise",
+          "summary": "Full report published by Reuters covering Market-Shaping M&A, Global Shocks & Structural Shifts developments and market implications.",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeEpDLXpFdThMVW9ZeU44Y2tWcUR6Y0d3dHMxeEFjelJQOXNScm1vVzJvMkZMVUU5QUNtMThVM24tWXZiLWdKTHp1WEVvSXB1dXU0V3cyX3RFYkJIamZKS3dlWnk4S0lYQXo4dWpKNXhncDc2QnZVR3A2Q3doV3l3bVMta3BMUG9qT1FIcmNCbGRRWmRYRno1dVlpNndLR2tXWG56X215R3hQZw?oc=5",
+          "source": "Reuters",
+          "sourceUrl": "https://www.reuters.com",
+          "publishedAt": "2026-12-17T10:09:26.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 03:39 PM IST",
+          "relativeAge": "8h ago"
         },
         {
           "id": "dt-story-59",
@@ -811,6 +811,28 @@ window.DWAITH_TIMES_EDITION = {
         },
         {
           "id": "dt-story-60",
+          "title": "17% tariff, safe farms, $500 billion goal: Your quick guide to what the India-US trade deal means for you",
+          "summary": "Full report published by The Economic Times covering Market-Shaping M&A, Global Shocks & Structural Shifts developments and market implications.",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/17-tariff-safe-farms-500-billion-goal-your-quick-guide-to-what-the-india-us-trade-deal-means-for-you/freeform/136751904/",
+          "source": "The Economic Times",
+          "sourceUrl": "https://economictimes.indiatimes.com/news/economy",
+          "publishedAt": "2026-12-15T14:14:31.0000000+05:30",
+          "publishedDisplay": "15 Dec 2026, 02:14 PM IST",
+          "relativeAge": "2d ago"
+        },
+        {
+          "id": "dt-story-61",
+          "title": "Merger News: ITC Infotech acquires 1.67 cr shares of Happiest Minds; separate listing planned - Know ratio; stock impact",
+          "summary": "Full report published by Mint covering Market-Shaping M&A, Global Shocks & Structural Shifts developments and market implications.",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPLURNMnFxN1BydlJUZEFBV3pVUjItdmN0UzNLTW1vb05ncW9zU3RrampQOGN1bFgyNVdZVk85V3ZjS0x1b3ZFbXRMcTRLVnNQV1hCS2JzNV9YcU5XUzVCZXBKcXZaaGlMQTRJRzZKLVZDWE5UUzFWMDdkSzJrbVdMSkI4ZjFaUDJoeDdjaXhlRWd5eTUxSXZOWXZ0LUM0VVhOQmZvc0l4R0lTSzNsZS1vRVd3QWs4ajQzWUZDNFd2U2hYUldJbkR4YVdkZFlYWW1XbmtZZkpuU0FENzhGYjRNT3RCcC1YRk9fWHlCRVFnbHF6ak95YnNLX0VRN19TVEJ6ZjZoazJzMWwxc1VlLWltMjVQSdIBmAJBVV95cUxNSU1oSThZWXdqcWVzY2pHODcwSGlKbHZiS0hhcGpTc0FVSzVaSzhJazh4Wml4S0tZWDFiNUpSR0ZaaVM5cnVmcUpYWTFBemNDckc2OWU4NC1wNTlkMkNLRGZfWnRIdnhKZ01yY1BNN2xHbnlOcGhCT2xrQTAwOTVmZzZqeXNFN0pDY0FVdUQ0OHhwNmhHZU9tR0R2UjR3OVZWUVNJOXBSM1pZX3lGemlvYmNEazNtSjZoeWpiWm1UUnNqMWNrSV9lWjBsU3VsRVFUUkdBOFpxYzMyOXI1clJLaXdzdmVETnRnTGd5NFdJZUFtQ2ZOWXNfeU4xclExYnJ2c3dpRXRCanRtSzBsYTZ5MzhNcjhmZXBB?oc=5",
+          "source": "Mint",
+          "sourceUrl": "https://www.livemint.com",
+          "publishedAt": "2026-12-16T04:59:59.0000000+00:00",
+          "publishedDisplay": "16 Dec 2026, 10:29 AM IST",
+          "relativeAge": "1d ago"
+        },
+        {
+          "id": "dt-story-62",
           "title": "US business activity slows sharply as factory output contracts, survey shows",
           "summary": "Full report published by Reuters covering Market-Shaping M&A, Global Shocks & Structural Shifts developments and market implications.",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNHA0RFFxYVV1TUNza0dmYmVsVHF1SHQyaTNPZnVaZ1Z0dnl2UUhPVzNFZkk5X3RFN1RxdFM1SEUtSjlEOW9JWGN1UUV2NF9ma2RhN3cxb2dhdjc1aUlPa0lGc0xsWHdyOGdmN0phQmZlY2pQNlVCakU5LXFaM1lXNXNodnJZZXdBOE1JOGg1eTRkTE1CbVhEWGFwX0NpZk1waVltanVrSDBEZFVrVFRwTFhmdlVMQ0k2?oc=5",
@@ -818,40 +840,18 @@ window.DWAITH_TIMES_EDITION = {
           "sourceUrl": "https://www.reuters.com",
           "publishedAt": "2026-12-16T14:49:44.0000000+00:00",
           "publishedDisplay": "16 Dec 2026, 08:19 PM IST",
-          "relativeAge": "16h ago"
-        },
-        {
-          "id": "dt-story-61",
-          "title": "India, Czech Republic set $8 billion trade goal in strategic upgrade",
-          "summary": "Full report published by supplychain.economictimes.indiatimes.com covering Market-Shaping M&A, Global Shocks & Structural Shifts developments and market implications.",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWUVsdDl1eUxNY3hKN2IweFpwNHhUaXl6TU5ZbDFQYVJkN20yS3cyczAtRUZfcUhRa0VURmdvQlVPX2psemZWaGNYUVVpeXNlM016UnF3cjFaOFZUWk9ITjd0Rk5QRm81TlBZRzlDTVJvdmtnU0wxUnEtWUs3a2pLVm1IR0JpSDNXeUNERXY2YS03UFo0bDljR25xWTVGaVBlSkdiUlhNT2x1bnFrZEVhTVlnb1hwek50OFg0cXFXUklMdUdGejlvWDBVaVd5M0tyNWNJRVhJa2ZJQTRjVHUxT9IB5gFBVV95cUxPVEhGWkY3bWVSQnZHQUV6alZDcXpVMkxxY0tVdHVBRlRpaUVBellGbWRmU3dHbUQ3V1JVUGtyQWt6SFk5TGhBeTJqSTgzWUVQSVVMbS1HX2lJSVB1WGVPWW5QSmVMamV4QWhoeDIzQ2NXdnNVV01kd3NJSTkydmdvNzZEcFBoeGpINWpJUlh2WHE3Y2xFRE5ZWkhBUGFRTlZ4NWdWX1JQdlNfSHdGcjh0bHFGVjVucDhwMnlMdXVkemk1cTRmRDQtQXM4QnF4a0hHODVIaktGM1JTejNtQkVOa3pGaGRndw?oc=5",
-          "source": "supplychain.economictimes.indiatimes.com",
-          "sourceUrl": "https://supplychain.economictimes.indiatimes.com",
-          "publishedAt": "2026-12-11T16:19:31.0000000+00:00",
-          "publishedDisplay": "11 Dec 2026, 09:49 PM IST",
-          "relativeAge": "5d ago"
-        },
-        {
-          "id": "dt-story-62",
-          "title": "Indian banks' bad loans likely to decline further despite economic uncertainty: S&P Global Market Intelligen..",
-          "summary": "Full report published by ET BFSI covering Market-Shaping M&A, Global Shocks & Structural Shifts developments and market implications.",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUWMzWXpLWG16OEkxU1VvRGtxZi1vVzdpNmlqV0FweUR2Rk4zTkVNd2w3UDFTQ1FNU3hFRXBzN0dSSXFNZE9JREwtV2UzRmZiazBkSHkzSEFkTEpvdS10d2xoOTdKT2lCOWtyOHZlQl9TaWxGSDYtWHpUWm1KbGVGNU50MzRZblRvZ2E2Qmd0RUN6RGgzeVFTMnhIdEN1MUhvR3pLUUJtTHlxdUtjdjZIZ2VReDBMSlN2X2lEaC1KN2pSRmoxdXlxaWh1eGJmZC1VT3UwZFRybUhZVTQ3UUJHSUFlU21scUVlSzRmN05BNFhfbmdtMXFYN0N5eloyQzJH0gH8AUFVX3lxTE5keDZTdkxzWjlwRmVDV21BcXcwRUJVRktXMlBXTXM2T2hDeU42TzAyV1ZFRlNmWkJkX2JsM01sTXA3LWZRR3ZpUFpsNjYwTktNNl9DTERyc2tnczd1ZzNLMTFMWlBtdlpCOVdaVXNIbGhHbjd0OHJPNGVaTDJUWC16eGNiLVRCQ1FuVkRtX3Q1SkQ4QWdMZXo5ZU9yZm5BZ2U2THUzLUQwR09ESmtZQXFmMF9Ed2MyV0hMMTAyaVg2TTlQWUtoTTN1M0FZdlZoc282azdxSXpZQlRBRGQzWTBXVndORkNpMk9zREFSSTFBZDFwSWs4Y1NuakVSdQ?oc=5",
-          "source": "ET BFSI",
-          "sourceUrl": "https://bfsi.economictimes.indiatimes.com",
-          "publishedAt": "2026-12-15T10:04:41.0000000+00:00",
-          "publishedDisplay": "15 Dec 2026, 03:34 PM IST",
           "relativeAge": "1d ago"
         },
         {
           "id": "dt-story-63",
-          "title": "India, US agree to trade deal, targeting $500 billion in trade by 2030",
-          "summary": "Full report published by Reuters covering Market-Shaping M&A, Global Shocks & Structural Shifts developments and market implications.",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGZUZmYwbWU2MHpGWC1MWFdpNmtMUkMxV09tNlZjV0FTeFVXZUhDWHZtWmJPZFpEb21yQWg4Rm5VVkdzMnY4ZHVXUUgyQXZHdFRBNEd3VzdzZUhUU0twR0tOMF9Pc1dpUmRIZHZKTEdHY1FVZUNFWFdVdUJoSGI3cmkxUy04NlFnRU9KVEtnMkw3dUFpUUZoMWhPVXZ6WVJZWFY5aVBvdkUxeHpQ?oc=5",
-          "source": "Reuters",
-          "sourceUrl": "https://www.reuters.com",
-          "publishedAt": "2026-12-15T07:55:47.0000000+00:00",
-          "publishedDisplay": "15 Dec 2026, 01:25 PM IST",
-          "relativeAge": "1d ago"
+          "title": "India, Canada target $70 billion trade by 2030, says PM Modi during Toronto address",
+          "summary": "Full report published by ET Manufacturing covering Market-Shaping M&A, Global Shocks & Structural Shifts developments and market implications.",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX19ZWkk2ZFZGUjRmOHN6SDRqMXlwbFZ4UnNqNS1KV2hHZ1FhbGo5dE03ZVpnYmNNN2NoZ21QU0JycDloRlhqX1VmdXpQU2EtRWdpZExaVzNVaThraWxWYkktM2t6Y1BNUmJvLW9wVjZBQVJUZC1kcmdNa0FzSE9EZUdMRFlVQmtPZTNUTmtMeUlYd1ViZEltMmRuWW43VDVVUVpoaXRISEhFNmRPWGZ2U0JsVnhVZVBvVUtOREM2M0h2RTFVSjVHOUdiUWtHVUVQamFvVmN0TUZVUHRGS3ZEc0RmRk9tbXhoVGk00gHwAUFVX3lxTFB5bkhOUFdnaDlaUE1Pd3NZdHp1WVI0MnhEaTVMQmlTUmZPUjlEQWwtTHZ2U1lnSzNkNGUxUGhUQTdRTEFRMEcxYl8zaWw4Qm8tM3o4bGtfMVNFa0I4UldpTDBLY182U1dHWE1EWWpvbXZSVlRGZHBTZk92Vm9DZmpVUGExbjA1ejQyWG5zYXl3a1dyRFN3YjBiNzgxSnFweDMta0FWWnhTTldsV2NuVmMwNGJDZjlPWm9GUW53bTJoTkVaaFdtQmZScEhPNkhxRjRQMC0yLXNPNTlvUkY2bkhBRnJaRHk0RGxtZVE3dDNWdg?oc=5",
+          "source": "ET Manufacturing",
+          "sourceUrl": "https://manufacturing.economictimes.indiatimes.com",
+          "publishedAt": "2026-12-12T05:52:13.0000000+00:00",
+          "publishedDisplay": "12 Dec 2026, 11:22 AM IST",
+          "relativeAge": "5d ago"
         }
       ]
     },
@@ -863,28 +863,72 @@ window.DWAITH_TIMES_EDITION = {
       "stories": [
         {
           "id": "dt-story-64",
+          "title": "Parliament Winter Session: Public sector banks set for major overhaul? What the Govt's new Banking Bill seeks to change",
+          "summary": "The proposed legislation is part of the broader effort to modernise governance structures in public sector banks and make them more responsive to changing requirements in the banking and financial services industry.",
+          "url": "https://www.livemint.com/industry/banking/parliament-winter-session-public-sector-banks-set-for-major-overhaul-what-the-govts-new-banking-bill-seeks-to-change-11797527125457.html",
+          "source": "Mint",
+          "sourceUrl": "https://www.livemint.com/industry",
+          "publishedAt": "2026-12-17T18:24:56.1372497+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
+          "relativeAge": "Just now"
+        },
+        {
+          "id": "dt-story-65",
+          "title": "Minister Mons Joseph unveils Keralam Water Conclave 2027 logo, outlines policy roadmap",
+          "summary": "Co-hosted with ETGovernment in Kochi in February 2027 under the theme “Reimagining Actionable Sustainability,” the conclave builds toward a new state water policy ahead of World Water Day.",
+          "url": "https://government.economictimes.indiatimes.com/news/policy/minister-mons-joseph-unveils-keralam-water-conclave-2027-logo-outlines-policy-roadmap/136825049",
+          "source": "ET Government",
+          "sourceUrl": "https://government.economictimes.indiatimes.com",
+          "publishedAt": "2026-12-17T19:58:19.0000000+05:30",
+          "publishedDisplay": "17 Dec 2026, 07:58 PM IST",
+          "relativeAge": "3h ago"
+        },
+        {
+          "id": "dt-story-66",
+          "title": "Kerala turns 44 rivers and dams into economic engines under new water policy",
+          "summary": "Chief Minister V D Satheesan emphasised that Kerala’s 600-km coastline, 44 rivers, and network of lakes represent immense economic and social capital that must be preserved, maintained, and modernised.",
+          "url": "https://government.economictimes.indiatimes.com/news/policy/kerala-turns-44-rivers-and-dams-into-economic-engines-under-new-water-policy/136824815",
+          "source": "ET Government",
+          "sourceUrl": "https://government.economictimes.indiatimes.com",
+          "publishedAt": "2026-12-17T19:46:52.0000000+05:30",
+          "publishedDisplay": "17 Dec 2026, 07:46 PM IST",
+          "relativeAge": "4h ago"
+        },
+        {
+          "id": "dt-story-67",
           "title": "Win-win for India and US, but structural caveats remain",
           "summary": "The proposed pact offers tariff relief to Indian exporters, including labour-intensive industries, drugs and select manufacturers, while protecting agriculture and dairy. However, unresolved legal safeguards and the pending Section 301...",
           "url": "https://www.livemint.com/economy/winwin-for-india-and-us-but-structural-caveats-remain-11797344908489.html",
           "source": "Mint",
           "sourceUrl": "https://www.livemint.com/economy",
-          "publishedAt": "2026-12-17T07:14:24.4994485+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
+          "publishedAt": "2026-12-17T18:24:55.9203151+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
           "relativeAge": "Just now"
         },
         {
-          "id": "dt-story-65",
-          "title": "Medtech industry seeks tariff exemption under India-US trade deal",
-          "summary": "Full report published by ET HealthWorld covering Fiscal Policy, Trade Diplomacy, Parliament & Economic Reforms developments and market implications.",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT1dhQnlyRzBtR09fRnQ5TDFHTjBOT2pOam9uRnVVS2RWWnBWek9nTlNrYWc5RUxKblp0TlFqcGNtMXdBWUU2NmtkbG9wNFc5LWhWZDJQTEFvT01TT1Nsa2xtMm8tN1lmYnMtRnZwYTJ6dnYwNi1nVEszRk1LRmxjU1c0ektCdFlETURtdUUyODRqa2JYTDVCLS1hMXR4aWlkQVZ3bi11WjhSdnhWWmFMZWJxSGtXTTNVNk41bnVrd29ySnZJS29ack0xb9IB0AFBVV95cUxQM2JzNkVCdWxqUjlHd0hnQjRQeC1YRGtobWRiMDJrWFU0ZldxNV9DeVpJbGVrNldLZHgwQVVnd0g0ZXdQNnY1ek9uVWFBa1FJQUtMNkk1Zk1pbHhhd0dtTDJvRlByWDhDRkpJdk51dHRLWlROazJpY2pzcTNFWTBRWkZCX3FkcGF3VDZTcmtlemttMkRpY0JjV2NKejF6di02bDZPOTNJaEhfTFJYQ1lSaUFtRk5VSmhzanBFYWZvRlZSVlRuVmlxR3NiYy0xZDdS?oc=5",
-          "source": "ET HealthWorld",
-          "sourceUrl": "https://health.economictimes.indiatimes.com",
-          "publishedAt": "2026-12-16T06:01:59.0000000+00:00",
-          "publishedDisplay": "16 Dec 2026, 11:31 AM IST",
-          "relativeAge": "1d ago"
+          "id": "dt-story-68",
+          "title": "New policy soon in Assam, certain categories to be made ineligible for govt land allocation: CM",
+          "summary": "Assam Chief Minister Himanta Biswa Sarma said the administration would strictly abide by the law in case of eviction and allotment of government land, following the recent attack on officials by a mob in Nellie in Morigaon district.",
+          "url": "https://government.economictimes.indiatimes.com/news/policy/new-policy-soon-in-assam-certain-categories-to-be-made-ineligible-for-govt-land-allocation-cm/136814438",
+          "source": "ET Government",
+          "sourceUrl": "https://government.economictimes.indiatimes.com",
+          "publishedAt": "2026-12-17T13:58:39.0000000+05:30",
+          "publishedDisplay": "17 Dec 2026, 01:58 PM IST",
+          "relativeAge": "9h ago"
         },
         {
-          "id": "dt-story-66",
+          "id": "dt-story-69",
+          "title": "India-EU FTA: Key concessions, safeguards & opportunities for India from the ‘mother of all trade deals’",
+          "summary": "India and the European Union signed a landmark free trade agreement, granting preferential access across 97% of India's tariff lines. The deal offers zero tariffs on 91% of Indian exports from Day 1, while opening opportunities across...",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-eu-fta-key-concessions-safeguards-amp-opportunities-for-india-from-the-mother-of-all-trade-deals/slideshow/136823358.cms",
+          "source": "The Economic Times",
+          "sourceUrl": "https://economictimes.indiatimes.com/markets",
+          "publishedAt": "2026-12-17T18:35:08.0000000+05:30",
+          "publishedDisplay": "17 Dec 2026, 06:35 PM IST",
+          "relativeAge": "5h ago"
+        },
+        {
+          "id": "dt-story-70",
           "title": "Women will now take key national decisions: PM Modi on quota bill passage",
           "summary": "Prime Minister Narendra Modi emphasized that empowering women is essential for the prosperity of the nation. The women's reservation bill, which recently passed in Parliament, reflects a pivotal step forward for gender equality.",
           "url": "https://government.economictimes.indiatimes.com/news/policy/women-will-now-take-key-national-decisions-pm-modi-on-quota-bill-passage/136443562",
@@ -895,7 +939,7 @@ window.DWAITH_TIMES_EDITION = {
           "relativeAge": "13d ago"
         },
         {
-          "id": "dt-story-67",
+          "id": "dt-story-71",
           "title": "India-US trade deal 'protects' farmers, sows seeds for bigger export gains",
           "summary": "India made its proposed USD 500 billion purchase of American products over five years conditional on availability, technical feasibility, and commercial terms, whereas Washington called it a firm commitment. The purchases, covering...",
           "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-us-trade-deal-protects-farmers-sows-seeds-for-bigger-export-gains/articleshow/136744417.cms",
@@ -906,58 +950,14 @@ window.DWAITH_TIMES_EDITION = {
           "relativeAge": "2d ago"
         },
         {
-          "id": "dt-story-68",
-          "title": "Eastern India must emerge as a major engine of economic growth: Vice-President Radhakrishnan",
-          "summary": "Vice-President C. P. Radhakrishnan called for Eastern India’s industrial transformation, stronger industry-government partnerships, local enterprise development and industry-aligned skill development.",
-          "url": "https://government.economictimes.indiatimes.com/news/policy/eastern-india-must-emerge-as-a-major-engine-of-economic-growth-vice-president-radhakrishnan/136807770",
-          "source": "ET Government",
-          "sourceUrl": "https://government.economictimes.indiatimes.com",
-          "publishedAt": "2026-12-17T08:33:18.0000000+05:30",
-          "publishedDisplay": "17 Dec 2026, 08:33 AM IST",
-          "relativeAge": "4h ago"
-        },
-        {
-          "id": "dt-story-69",
-          "title": "Welspun, Avalon among 7 stocks with highest US exposure. Motilal Oswal sees trade deal opportunity",
-          "summary": "Motilal Oswal identifies seven stocks, including Welspun Living, Avalon Technologies and LT Foods, that could benefit from improved tariff competitiveness and better US market access under the India-US trade deal.",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/welspun-avalon-among-7-stocks-with-highest-us-exposure-motilal-oswal-sees-trade-deal-opportunity/slideshow/136785725.cms",
-          "source": "The Economic Times",
-          "sourceUrl": "https://economictimes.indiatimes.com/markets/stocks",
-          "publishedAt": "2026-12-16T15:22:53.0000000+05:30",
-          "publishedDisplay": "16 Dec 2026, 03:22 PM IST",
-          "relativeAge": "21h ago"
-        },
-        {
-          "id": "dt-story-70",
-          "title": "India-US trade deal to boost food processing, labour-intensive sector exports: TPCI",
-          "summary": "India’s deal with the United States is expected to boost food and labour-intensive exports. The deal places 70% of India’s exports within markets served by its FTA partners. Both countries target $500 billion trade by 2030, from nearly...",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-to-boost-food-processing-labour-intensive-sector-exports-tpci/articleshow/136783851.cms",
-          "source": "The Economic Times",
-          "sourceUrl": "https://economictimes.indiatimes.com/news/economy",
-          "publishedAt": "2026-12-16T14:23:47.0000000+05:30",
-          "publishedDisplay": "16 Dec 2026, 02:23 PM IST",
-          "relativeAge": "22h ago"
-        },
-        {
-          "id": "dt-story-71",
-          "title": "Rajasthan banks on storage, policy incentives to accelerate renewable energy growth",
-          "summary": "State targets 10 GW of energy storage by 2030 as it rolls out incentives for developers and addresses transmission bottlenecks, land conversion hurdles and discom debt.",
-          "url": "https://government.economictimes.indiatimes.com/news/policy/rajasthan-banks-on-storage-policy-incentives-to-accelerate-renewable-energy-growth/136729116",
-          "source": "ET Government",
-          "sourceUrl": "https://government.economictimes.indiatimes.com",
-          "publishedAt": "2026-12-14T18:31:30.0000000+05:30",
-          "publishedDisplay": "14 Dec 2026, 06:31 PM IST",
-          "relativeAge": "2d ago"
-        },
-        {
           "id": "dt-story-72",
-          "title": "‘India charged us a lot’: Trump’s tariff remark comes after India-US trade agreement",
-          "summary": "Full report published by The Economic Times covering Fiscal Policy, Trade Diplomacy, Parliament & Economic Reforms developments and market implications.",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-charged-us-a-lot-trumps-tariff-remark-comes-after-india-us-trade-agreement/videoshow/136774801.cms",
-          "source": "The Economic Times",
-          "sourceUrl": "https://economictimes.indiatimes.com/news/economy",
-          "publishedAt": "2026-12-16T06:47:01.0000000+05:30",
-          "publishedDisplay": "16 Dec 2026, 06:47 AM IST",
+          "title": "Medtech industry seeks tariff exemption under India-US trade deal",
+          "summary": "Full report published by ET HealthWorld covering Fiscal Policy, Trade Diplomacy, Parliament & Economic Reforms developments and market implications.",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNT1dhQnlyRzBtR09fRnQ5TDFHTjBOT2pOam9uRnVVS2RWWnBWek9nTlNrYWc5RUxKblp0TlFqcGNtMXdBWUU2NmtkbG9wNFc5LWhWZDJQTEFvT01TT1Nsa2xtMm8tN1lmYnMtRnZwYTJ6dnYwNi1nVEszRk1LRmxjU1c0ektCdFlETURtdUUyODRqa2JYTDVCLS1hMXR4aWlkQVZ3bi11WjhSdnhWWmFMZWJxSGtXTTNVNk41bnVrd29ySnZJS29ack0xb9IB0AFBVV95cUxQM2JzNkVCdWxqUjlHd0hnQjRQeC1YRGtobWRiMDJrWFU0ZldxNV9DeVpJbGVrNldLZHgwQVVnd0g0ZXdQNnY1ek9uVWFBa1FJQUtMNkk1Zk1pbHhhd0dtTDJvRlByWDhDRkpJdk51dHRLWlROazJpY2pzcTNFWTBRWkZCX3FkcGF3VDZTcmtlemttMkRpY0JjV2NKejF6di02bDZPOTNJaEhfTFJYQ1lSaUFtRk5VSmhzanBFYWZvRlZSVlRuVmlxR3NiYy0xZDdS?oc=5",
+          "source": "ET HealthWorld",
+          "sourceUrl": "https://health.economictimes.indiatimes.com",
+          "publishedAt": "2026-12-16T06:01:59.0000000+00:00",
+          "publishedDisplay": "16 Dec 2026, 11:31 AM IST",
           "relativeAge": "1d ago"
         }
       ]
@@ -975,23 +975,34 @@ window.DWAITH_TIMES_EDITION = {
           "url": "https://www.livemint.com/economy/india-inflation-trade-deficit-data-rbi-monetary-policy-repo-rate-indian-economy-11797265544466.html",
           "source": "Mint",
           "sourceUrl": "https://www.livemint.com/economy",
-          "publishedAt": "2026-12-17T07:14:24.5033516+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
+          "publishedAt": "2026-12-17T18:24:55.9265324+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
           "relativeAge": "Just now"
         },
         {
           "id": "dt-story-74",
-          "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 17, 2026",
-          "summary": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Thursday, December 17, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of...",
-          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64208",
+          "title": "Governor’s Interaction with MSMEs and Banks",
+          "summary": "On the eve of the 626 th Central Board Meeting of the Reserve Bank of India, Governor Shri Sanjay Malhotra interacted with MSME entrepreneurs and senior officials of banks in Shillong to understand their perspectives on access to...",
+          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214",
           "source": "RBI",
           "sourceUrl": "https://www.rbi.org.in",
-          "publishedAt": "2026-12-17T10:05:00.0000000+00:00",
-          "publishedDisplay": "17 Dec 2026, 03:35 PM IST",
+          "publishedAt": "2026-12-17T19:00:00.0000000+00:00",
+          "publishedDisplay": "18 Dec 2026, 12:30 AM IST",
           "relativeAge": "Just now"
         },
         {
           "id": "dt-story-75",
+          "title": "RBI imposes monetary penalty on Sai Sanjivani Co-operative Bank Ltd",
+          "summary": "The Reserve Bank of India (RBI) has, by an order dated December 09, 2026, imposed a monetary penalty of ₹6.00 lakh (Rupees Six Lakh only) on Sai Sanjivani Co-operative Bank Ltd. (the bank) for contravention of provisions of Sections...",
+          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64213",
+          "source": "RBI",
+          "sourceUrl": "https://www.rbi.org.in",
+          "publishedAt": "2026-12-17T17:35:00.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:05 PM IST",
+          "relativeAge": "49m ago"
+        },
+        {
+          "id": "dt-story-76",
           "title": "Underwriting Auction for sale of Government Securities for ₹33,000 crore on December 18, 2026",
           "summary": "Government of India has announced the sale (re-issue) of Government Securities, as detailed below, through auction to be held on December 18, 2026 (Friday). As per the extant scheme of underwriting commitment notified on November 14...",
           "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64210",
@@ -999,10 +1010,21 @@ window.DWAITH_TIMES_EDITION = {
           "sourceUrl": "https://www.rbi.org.in",
           "publishedAt": "2026-12-17T11:45:00.0000000+00:00",
           "publishedDisplay": "17 Dec 2026, 05:15 PM IST",
-          "relativeAge": "Just now"
+          "relativeAge": "6h ago"
         },
         {
-          "id": "dt-story-76",
+          "id": "dt-story-77",
+          "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 17, 2026",
+          "summary": "On a review of current and evolving liquidity conditions, it has been decided to conduct a Variable Rate Repo (VRR) auction on Thursday, December 17, 2026, as under: Sl. No. Notified Amount (₹ crore) Tenor (day) Window Timing Date of...",
+          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64208",
+          "source": "RBI",
+          "sourceUrl": "https://www.rbi.org.in",
+          "publishedAt": "2026-12-17T10:05:00.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 03:35 PM IST",
+          "relativeAge": "8h ago"
+        },
+        {
+          "id": "dt-story-78",
           "title": "Money Market Operations as on December 16, 2026",
           "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,22,002.23 6.02 4.80-6.50 I. Call Money 16,684.68 6.02 4.80-6.15 II. Triparty...",
           "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64207",
@@ -1010,62 +1032,40 @@ window.DWAITH_TIMES_EDITION = {
           "sourceUrl": "https://www.rbi.org.in",
           "publishedAt": "2026-12-17T09:00:00.0000000+00:00",
           "publishedDisplay": "17 Dec 2026, 02:30 PM IST",
-          "relativeAge": "Just now"
-        },
-        {
-          "id": "dt-story-77",
-          "title": "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
-          "summary": "Indian government bonds weakened Thursday as Middle East tensions lifted oil prices and unsettled markets. The 2036 bond yield rose to 7.2355%, while Brent crude hit $88 a barrel. Higher oil could expand India’s import bill, pressure...",
-          "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-slip-as-brent-surges-5-5-in-two-sessions-fans-inflation-worries/articleshow/136810686.cms",
-          "source": "The Economic Times",
-          "sourceUrl": "https://economictimes.indiatimes.com/markets",
-          "publishedAt": "2026-12-17T11:17:44.0000000+05:30",
-          "publishedDisplay": "17 Dec 2026, 11:17 AM IST",
-          "relativeAge": "1h ago"
-        },
-        {
-          "id": "dt-story-78",
-          "title": "Conversion/Switch of Government of India Dated Securities",
-          "summary": "Government of India undertakes conversion/switch operations with market participants as well as with the Reserve Bank with the objective of smoothening its liability profile as well as for market development. As part of these...",
-          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64206",
-          "source": "RBI",
-          "sourceUrl": "https://www.rbi.org.in",
-          "publishedAt": "2026-12-16T17:40:00.0000000+00:00",
-          "publishedDisplay": "16 Dec 2026, 11:10 PM IST",
-          "relativeAge": "13h ago"
+          "relativeAge": "9h ago"
         },
         {
           "id": "dt-story-79",
-          "title": "India seals 3 trade pacts with Canada, US, EU in 6 days, covering 50% of global GDP; eyes $30 trillion economy by 2047",
-          "summary": "India has concluded three major trade pacts with Canada, the US and EU in six days, connecting 30 nations representing 50% of global GDP. Commerce Minister Piyush Goyal said India aims to become a $30 trillion economy by 2047.",
-          "url": "https://www.livemint.com/economy/india-seals-3-trade-pacts-with-canada-us-eu-in-6-days-covering-50-of-global-gdp-eyes-30-trillion-economy-by-2047-11797471386650.html",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com/economy",
-          "publishedAt": "2026-12-17T07:14:24.4963279+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
-          "relativeAge": "Just now"
-        },
-        {
-          "id": "dt-story-80",
           "title": "Mint Explainer: Will food inflation stay high through 2027?",
           "summary": "A weaker kharif harvest, subdued rabi sowing, and the prospect of a prolonged El Niño could keep food supplies under pressure, even as the government takes steps to cool prices.",
           "url": "https://www.livemint.com/economy/will-food-inflation-stay-high-through-2027-el-nino-mint-explainer-11797398750255.html",
           "source": "Mint",
           "sourceUrl": "https://www.livemint.com/economy",
-          "publishedAt": "2026-12-17T07:14:24.4991007+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
+          "publishedAt": "2026-12-17T18:24:55.9197999+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
+          "relativeAge": "Just now"
+        },
+        {
+          "id": "dt-story-80",
+          "title": "India seals 3 trade pacts with Canada, US, EU in 6 days, covering 50% of global GDP; eyes $30 trillion economy by 2047",
+          "summary": "India has concluded three major trade pacts with Canada, the US and EU in six days, connecting 30 nations representing 50% of global GDP. Commerce Minister Piyush Goyal said India aims to become a $30 trillion economy by 2047.",
+          "url": "https://www.livemint.com/economy/india-seals-3-trade-pacts-with-canada-us-eu-in-6-days-covering-50-of-global-gdp-eyes-30-trillion-economy-by-2047-11797471386650.html",
+          "source": "Mint",
+          "sourceUrl": "https://www.livemint.com/economy",
+          "publishedAt": "2026-12-17T18:24:55.9157273+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
           "relativeAge": "Just now"
         },
         {
           "id": "dt-story-81",
-          "title": "Money Market Operations as on December 15, 2026",
-          "summary": "(Amount in ₹ crore, Rate in Per cent) MONEY MARKETS @ --> Money Markets @ Volume (One Leg) Weighted Average Rate Range A. Overnight Segment (I+II+III+IV) 7,42,939.55 6.07 4.75-6.75 I. Call Money 15,626.87 6.04 4.80-6.35 II. Triparty...",
-          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64202",
+          "title": "Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 – The Gauhati Co-operative Urban Bank Ltd., Guwahati – Extension of period",
+          "summary": "The Reserve Bank of India issued Directions under Section 35A read with Section 56 of the Banking Regulation Act, 1949 to The Gauhati Co-operative Urban Bank Ltd., Guwahati vide Directive No.GWH.DOS.ADM.No.S233/01-10-101/2025-2026 dated...",
+          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64212",
           "source": "RBI",
           "sourceUrl": "https://www.rbi.org.in",
-          "publishedAt": "2026-12-16T09:00:00.0000000+00:00",
-          "publishedDisplay": "16 Dec 2026, 02:30 PM IST",
-          "relativeAge": "22h ago"
+          "publishedAt": "2026-12-17T17:00:00.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 10:30 PM IST",
+          "relativeAge": "1h ago"
         }
       ]
     },
@@ -1082,8 +1082,8 @@ window.DWAITH_TIMES_EDITION = {
           "url": "https://www.livemint.com/economy/us-bond-market-is-flashing-a-weaker-recession-warning-should-the-global-economy-be-concerned-explained-11797435710923.html",
           "source": "Mint",
           "sourceUrl": "https://www.livemint.com/economy",
-          "publishedAt": "2026-12-17T07:14:24.4970344+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
+          "publishedAt": "2026-12-17T18:24:55.9167703+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
           "relativeAge": "Just now"
         },
         {
@@ -1093,8 +1093,8 @@ window.DWAITH_TIMES_EDITION = {
           "url": "https://www.livemint.com/industry/sebi-tuhin-kanta-pandey-insurers-pension-funds-bond-market-policy-regulation-11797245684081.html",
           "source": "Mint",
           "sourceUrl": "https://www.livemint.com/industry",
-          "publishedAt": "2026-12-17T07:14:24.5629346+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
+          "publishedAt": "2026-12-17T18:24:56.1520118+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
           "relativeAge": "Just now"
         },
         {
@@ -1106,7 +1106,7 @@ window.DWAITH_TIMES_EDITION = {
           "sourceUrl": "https://bfsi.economictimes.indiatimes.com",
           "publishedAt": "2026-12-15T13:21:22.0000000+00:00",
           "publishedDisplay": "15 Dec 2026, 06:51 PM IST",
-          "relativeAge": "1d ago"
+          "relativeAge": "2d ago"
         },
         {
           "id": "dt-story-85",
@@ -1117,18 +1117,18 @@ window.DWAITH_TIMES_EDITION = {
           "sourceUrl": "https://www.rbi.org.in",
           "publishedAt": "2026-12-16T14:35:00.0000000+00:00",
           "publishedDisplay": "16 Dec 2026, 08:05 PM IST",
-          "relativeAge": "16h ago"
+          "relativeAge": "1d ago"
         },
         {
           "id": "dt-story-86",
-          "title": "Mutual fund SIP after investor’s death: What happens to future instalments and existing investments? Expert explains",
+          "title": "Mutual fund changes from January 2027: PGIM SIPs, Tata ETF names, & daily investment rules explained",
           "summary": "Full report published by Mint covering G-Sec Yields, Corporate Debt, Liquidity & AMC Updates developments and market implications.",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOZnd1elhyRi1HRWVUYlFoLVRTRUlVY0FsRW5uZk5Od0VYdFEtb3Y0ZkF5UEJxZDlKUnpuVGpPVnhZOEVFSHZKMHNvSWFpRkF4M0tVNHRCMWVMUlIxQUNscDNXTE1tenFvc2ZXc3FYQUh6NmRNNV9yMWwzeWFpX05PdEktNDM5cUZWdVRPLTdSWkUxY192NjRxYy1LVDg5eDFjaTM4ek1oNURJWW5Ca1VfZHF4dE05RkFnSXk5em9YV2taV3NQT2JIXzJ1S0ZudTNZZTBUMEIwcHp3OEpVNjQ0VTJhcnRzeEw3a0RKdXdwb2tST1VSQXFlZHVldFZpN1lzMjRpd05YbGE0UHpOZElr0gGUAkFVX3lxTE5WN0t3UlM1TDFzS3kya2tVV2JKbU1fLVhkQkhXZjRDODdXc0ZSMDZsT295T2s2ZmN3MG0yRzIwcHFLYkJ1Y2hTNEdwNmtqM0JyeEJDMTBsT3RJc3JEWFRfVlhsRUFQeWk2dkloc0ZMQnJKSFVqUjlTTTRxNldsSEUxY0gxdUJ0WEJwb0tUMV85NWlROExIOFNRTk5zc0w1eGV4VFYxdVhXc2VWYlYtVDFCbmZVVzhIN0JmRThyR2tQTXFyLXlnQXZ1cXAzUGVQM21wa0JjR1VPYXUzdlo0TDQzbURPeHhEai1IWmxlSURkMnkxRVpPcWVlc3ZOLXZKZVBLQ0htc0xYXzBMVDN6aWZYaEVjag?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQV2E2V1FsUld3X1V4VUZ5ajBROGVHLWlVcHFmTWlBRlNmLVRIbTgzbmJ2N3g1OGpFeGkzR3VFNTBoVUJ6eUtVOFBjTWNpUzQ3blhNLXB3b2ZqWUQ5eUEwOTdWQnhLMEROaUVXZkE0eEJidEN2QThCb3dMbEM5R2JqdFhVREJBc2N4RTBUVWExZ0E0WV9jZGUxVWtmVF9JV2FPYmNaU18yZ0NNTVVSb29aRmJwcU5ZcXJBd0tYS19jZ3hQamlhRnhIU1JYY21pNk1XS014bWJ4cE5nTDRvc0lZcFRsYW1jTTDSAewBQVVfeXFMTWMteVptRFJHQjhITFRIN2dxLTRNR2dIYUJJTktBLUZ0dk9acG5JUFZhNVFBZTlaT0VfdUNIZUU1RkFDNGtrTkY2cVFpVjUtOENSVko3b1BPV0E0ZzdqTmVReHpBQVRQWVFDZkJqRDJ3UWN2N0xNSFMyZFVGeVhTb0dtQnd6Z0h5S2tOTjlfQWlyN1EyMXZWaTdKcWwxQnI5STRwNnB5akZwWjQwOTlzOElxOTdZSVdWU2xDMzB3RUdLd1FCRzYwNVBHVWl0NThLUmVmdGZiYUI3Yng2RUg2NUEzLXFHTzE1aE9LN1Q?oc=5",
           "source": "Mint",
           "sourceUrl": "https://www.livemint.com",
-          "publishedAt": "2026-12-16T01:04:23.0000000+00:00",
-          "publishedDisplay": "16 Dec 2026, 06:34 AM IST",
-          "relativeAge": "1d ago"
+          "publishedAt": "2026-12-17T12:34:41.0000000+00:00",
+          "publishedDisplay": "17 Dec 2026, 06:04 PM IST",
+          "relativeAge": "5h ago"
         },
         {
           "id": "dt-story-87",
@@ -1150,10 +1150,21 @@ window.DWAITH_TIMES_EDITION = {
           "sourceUrl": "https://bfsi.economictimes.indiatimes.com",
           "publishedAt": "2023-02-28T08:00:00.0000000+00:00",
           "publishedDisplay": "28 Feb 2023, 01:30 PM IST",
-          "relativeAge": "1387d ago"
+          "relativeAge": "1388d ago"
         },
         {
           "id": "dt-story-89",
+          "title": "Mutual fund SIP after investor’s death: What happens to future instalments and existing investments? Expert explains",
+          "summary": "Full report published by Mint covering G-Sec Yields, Corporate Debt, Liquidity & AMC Updates developments and market implications.",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOZnd1elhyRi1HRWVUYlFoLVRTRUlVY0FsRW5uZk5Od0VYdFEtb3Y0ZkF5UEJxZDlKUnpuVGpPVnhZOEVFSHZKMHNvSWFpRkF4M0tVNHRCMWVMUlIxQUNscDNXTE1tenFvc2ZXc3FYQUh6NmRNNV9yMWwzeWFpX05PdEktNDM5cUZWdVRPLTdSWkUxY192NjRxYy1LVDg5eDFjaTM4ek1oNURJWW5Ca1VfZHF4dE05RkFnSXk5em9YV2taV3NQT2JIXzJ1S0ZudTNZZTBUMEIwcHp3OEpVNjQ0VTJhcnRzeEw3a0RKdXdwb2tST1VSQXFlZHVldFZpN1lzMjRpd05YbGE0UHpOZElr0gGUAkFVX3lxTE5WN0t3UlM1TDFzS3kya2tVV2JKbU1fLVhkQkhXZjRDODdXc0ZSMDZsT295T2s2ZmN3MG0yRzIwcHFLYkJ1Y2hTNEdwNmtqM0JyeEJDMTBsT3RJc3JEWFRfVlhsRUFQeWk2dkloc0ZMQnJKSFVqUjlTTTRxNldsSEUxY0gxdUJ0WEJwb0tUMV85NWlROExIOFNRTk5zc0w1eGV4VFYxdVhXc2VWYlYtVDFCbmZVVzhIN0JmRThyR2tQTXFyLXlnQXZ1cXAzUGVQM21wa0JjR1VPYXUzdlo0TDQzbURPeHhEai1IWmxlSURkMnkxRVpPcWVlc3ZOLXZKZVBLQ0htc0xYXzBMVDN6aWZYaEVjag?oc=5",
+          "source": "Mint",
+          "sourceUrl": "https://www.livemint.com",
+          "publishedAt": "2026-12-16T01:04:23.0000000+00:00",
+          "publishedDisplay": "16 Dec 2026, 06:34 AM IST",
+          "relativeAge": "1d ago"
+        },
+        {
+          "id": "dt-story-90",
           "title": "HDFC Bank, SBI emerge as top mutual fund value gainers in November; Bajaj Auto, ONGC lag | Check full list",
           "summary": "Full report published by Mint covering G-Sec Yields, Corporate Debt, Liquidity & AMC Updates developments and market implications.",
           "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSXp3b3dwcmd3alN4MDNKRGJLbXpkZzZwX24zRFZ3dHBzT3NOV1Fhc0JPSkdLYldfVUJfNlNscVdUWGJVZUNUSzJpc0lRTDBuZkFYaEpkR1RGLXh1dVQ4Wll5djhGd2JBVjkwT1RMV1FKYUdXWThYWWhDRkhPSUVUeTNDSVpqM1AxM3hIcGV2N2RvbkEzWEUyOUZwZDNkVXZQRmZpaDBmT2JMQ2ExalhHUkxzdVNyMnZFaHQ2MWZlaVJCX0Z2SFlSMERkd3FLbDR0WE1TR21CYk1HSWxkM1pNemxkY19zdTBqWEpIR0R5N3FjV1VyNEdacU16YWZqcVJi0gGGAkFVX3lxTE9ScWdUcXN0YlVFZGpKc0Z1b2U5SXFIWmVnY3pOVXpyYUN0T3pRcW11WWFOSEpreXNwX2kwalVvdWFLQlFJQkZmdVlxQ2dUckkxT1JiblJZcmZ6NmNGdlJBM2FVQkhwRXRoX1FCalVjMk5XTF9aMk9Ya3pmeEc5RzdBaUJzYWlZUmc3ZS1IUTFiaEl3ZExxMS1fVkVkRGVPOG16ek5PNURmcFJZRFREbWxBR2hXVjZkU0dra0VSeHI2Y1B6cmRUZS0xcGNnZ0NOTlgxOTlyZEhQLVhKZ2pzaGpkbzJGdVlFdzJiRHh5d3BOVjVvelVtalY0ZGotSkt5YllMMlRIVkE?oc=5",
@@ -1161,18 +1172,7 @@ window.DWAITH_TIMES_EDITION = {
           "sourceUrl": "https://www.livemint.com",
           "publishedAt": "2026-12-16T10:59:46.0000000+00:00",
           "publishedDisplay": "16 Dec 2026, 04:29 PM IST",
-          "relativeAge": "20h ago"
-        },
-        {
-          "id": "dt-story-90",
-          "title": "India-US trade deal: Which equity and sectoral mutual fund categories could deliver big money gains? Experts weigh in",
-          "summary": "Full report published by Mint covering G-Sec Yields, Corporate Debt, Liquidity & AMC Updates developments and market implications.",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPTWlKWUctRnpXUHNjb1J4c0RrM0xiaDJSMnBWNnhnSzYwYTFaQWVJdHRvd3BXNWlmOF9qanNiaEx4SEozSVMyTnVPcHNhN1BpSExMYXVTMUFrRlJwdHE3aVZPNHVHM25NVGpDYlN6aENHNUtobkt0bWZPQkRBQXR4QzZkTmx1TVpLWEVnT1g4UTRxejdsWXZaYklobU9PSURzYzFjaTZJYTlzbDZ1cVhDS2pIQnZ2YklRaDNoZ0pLbEVjREFaSEdPQ3QtMTFfamYySUxIRXg3NzBsY28xS0hGYV9PbV9MSDFTR3JGb0FfN003S3hBTXo0dE85YVVCeS1sY0plYnYtY3NvUDE1bXRJ0gGUAkFVX3lxTE9ZLWpuYW12VGpVTER4bmNxbzlhUnZtei01TlNtXzFMUWVBQlg2aklXeXpVZUt1MTVNejdpUW11ODVmSmhLbEF3YkY5QjN3U3ZEUlh4UFlVclF2aTI1TXRMVFRwYWtSVllVa095YjEwMkpYazFyYlhMQzliVENZZDI3TmFlVGJROGdfaFlwMmVCNzRGUnpOcTFUN0NzYTN6U0lyOThsQzRORGFwTHlIRGVmbmN0Tm9nY1lKUnZZWXllYlV5a0dsUEswYlFHb2o0WVBLWTRHcHZWRlh3OFZtZ3QwMk5fQjhGeHJGU0F5ZUNnVVEwelpEMU1nOHZLcW13bUpKZ181dkFFWFcyMVNFU3JFbjQ4ZA?oc=5",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com",
-          "publishedAt": "2026-12-16T09:21:04.0000000+00:00",
-          "publishedDisplay": "16 Dec 2026, 02:51 PM IST",
-          "relativeAge": "21h ago"
+          "relativeAge": "1d ago"
         }
       ]
     },
@@ -1184,101 +1184,101 @@ window.DWAITH_TIMES_EDITION = {
       "stories": [
         {
           "id": "dt-story-91",
-          "title": "India bets ₹69,725 crore on shipbuilding push, fleet expansion",
-          "summary": "India will seek to turn its shipbuilding package into orders and manufacturing capacity, attract global shipbuilders and expand its merchant fleet, while pushing private investment in ports and coastal shipping.",
-          "url": "https://www.livemint.com/industry/india-shipbuilding-fleet-shipyard-expansion-ports-investment-freight-sagarmala-11796624364656.html",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com/industry",
-          "publishedAt": "2026-12-17T07:14:24.5634577+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
-          "relativeAge": "Just now"
-        },
-        {
-          "id": "dt-story-92",
           "title": "Noida Expressway real estate boom: Property prices jump as office space expansion and infra drive housing demand",
           "summary": "The combination of commercial development, residential appreciation and rental growth has strengthened the Noida–Greater Noida Expressway’s position as an important real estate corridor.",
           "url": "https://www.livemint.com/industry/infrastructure/noida-expressway-real-estate-boom-property-prices-jump-as-office-space-expansion-and-infra-drive-housing-demand-11797441993193.html",
           "source": "Mint",
           "sourceUrl": "https://www.livemint.com/industry",
-          "publishedAt": "2026-12-17T07:14:24.5231229+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
+          "publishedAt": "2026-12-17T18:24:56.1474564+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
+          "relativeAge": "Just now"
+        },
+        {
+          "id": "dt-story-92",
+          "title": "DDA announces New Year e-auction of 130 properties in Delhi: Check locations of plots, shops on offer",
+          "summary": "DDA has launched the 24th phase of its E-Auction, offering 130 properties, including residential, group housing, commercial and industrial plots, along with built-up shops across Delhi.",
+          "url": "https://www.livemint.com/industry/real-estate/dda-announces-new-year-e-auction-of-130-properties-in-delhi-check-locations-of-plots-shops-on-offer-11797517492123.html",
+          "source": "Mint",
+          "sourceUrl": "https://www.livemint.com/industry",
+          "publishedAt": "2026-12-17T18:24:56.1384374+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
           "relativeAge": "Just now"
         },
         {
           "id": "dt-story-93",
-          "title": "Interim dividend: Canara Bank is the promoter! Company to announce first cash reward of FY27 next week",
-          "summary": "Dividend stock: Can Fin Homes will announce the first interim dividend of FY27 next week. Canara Bank is the promoter of Can Fin Homes, holding 30 per cent stake.",
-          "url": "https://www.livemint.com/market/stock-market-news/interim-dividend-canara-bank-is-the-promoter-company-to-announce-first-cash-reward-of-fy27-next-week-11797476577827.html",
+          "title": "Can banks link insurance purchases to account opening? What RBI’s rules say on mis-selling, consent and customer rights",
+          "summary": "If you approach a bank to open an account and an employee insists that you must also buy an insurance policy, the practice could amount to compulsory bundling and mis-selling under the RBI’s directions.",
+          "url": "https://www.livemint.com/industry/banking/can-banks-link-insurance-purchases-to-account-opening-what-rbi-s-rules-say-on-mis-selling-consent-and-customer-rights-11797505314241.html",
           "source": "Mint",
-          "sourceUrl": "https://www.livemint.com/market",
-          "publishedAt": "2026-12-17T07:14:24.3965869+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
+          "sourceUrl": "https://www.livemint.com/industry",
+          "publishedAt": "2026-12-17T18:24:56.1410588+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
           "relativeAge": "Just now"
         },
         {
           "id": "dt-story-94",
-          "title": "India–US interim trade deal prescribes duty-free access for generic drugs",
-          "summary": "The interim agreement preserves zero-duty access for Indian generic drugs and pharmaceutical ingredients in the US, but medical device exporters are seeking similar relief amid concerns over higher duties and market access.",
-          "url": "https://www.livemint.com/industry/india-us-trade-deal-indian-generic-drugs-retain-zero-duty-access-11797318275226.html",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com/industry",
-          "publishedAt": "2026-12-17T07:14:24.5658439+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
-          "relativeAge": "Just now"
-        },
-        {
-          "id": "dt-story-95",
           "title": "Real estate market: Is air pollution shaping Delhi-NCR homebuying? Which developers are addressing it? Report reveals",
           "summary": "Delhi-NCR developers are reportedly adding air-purification systems, filtered fresh-air supply and real-time monitoring to residential projects as pollution increasingly shapes homebuyer preferences. A survey of over 1,800 people found...",
           "url": "https://www.livemint.com/industry/real-estate/real-estate-market-is-air-pollution-shaping-delhi-ncr-homebuying-which-developers-are-addressing-it-report-reveals-11797435239447.html",
           "source": "Mint",
           "sourceUrl": "https://www.livemint.com/industry",
-          "publishedAt": "2026-12-17T07:14:24.5234609+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
+          "publishedAt": "2026-12-17T18:24:56.1480303+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
           "relativeAge": "Just now"
         },
         {
-          "id": "dt-story-96",
-          "title": "Centre weighs 40% import duty on electric trucks as Chinese rivals gain ground",
-          "summary": "Indian automakers want higher tariffs to curb cheaper Chinese imports, but gaps in domestic truck portfolios and a shortage of high-capacity chargers remain obstacles to electric freight adoption.",
-          "url": "https://www.livemint.com/industry/centre-weighs-40-import-duty-on-electric-trucks-as-chinese-rivals-gain-ground-11797324568437.html",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com/industry",
-          "publishedAt": "2026-12-17T07:14:24.5639700+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
-          "relativeAge": "Just now"
-        },
-        {
-          "id": "dt-story-97",
-          "title": "The 17% edge: EU trade deal has a leg-up for labour-intensive exports from India",
-          "summary": "The elimination of import duties of up to 17% will help Indian textile, leather and jewellery exporters compete with rivals such as Bangladesh, Vietnam and China, opening up growth opportunities in three European markets collectively...",
-          "url": "https://www.livemint.com/economy/indiaeu-fta-to-boost-textiles-gems-and-jewellery-leather-exports-11797428291024.html",
-          "source": "Mint",
-          "sourceUrl": "https://www.livemint.com/economy",
-          "publishedAt": "2026-12-17T07:14:24.4974018+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
-          "relativeAge": "Just now"
-        },
-        {
-          "id": "dt-story-98",
+          "id": "dt-story-95",
           "title": "Textiles, apparel, gems and jewellery eye gains from US trade deal",
           "summary": "Lower tariffs could help Indian exporters regain lost ground in the US market and compete with suppliers such as China, Vietnam, Bangladesh, Thailand, Italy, Belgium and Israel, but the extent of the gains will depend on...",
           "url": "https://www.livemint.com/economy/india-us-trade-deal-textiles-apparel-gems-jewellery-gains-china-vietnam-bangladesh-lower-tariffs-11797320546002.html",
           "source": "Mint",
           "sourceUrl": "https://www.livemint.com/economy",
-          "publishedAt": "2026-12-17T07:14:24.5013974+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
+          "publishedAt": "2026-12-17T18:24:55.9233878+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
+          "relativeAge": "Just now"
+        },
+        {
+          "id": "dt-story-96",
+          "title": "The 17% edge: EU trade deal has a leg-up for labour-intensive exports from India",
+          "summary": "The elimination of import duties of up to 17% will help Indian textile, leather and jewellery exporters compete with rivals such as Bangladesh, Vietnam and China, opening up growth opportunities in three European markets collectively...",
+          "url": "https://www.livemint.com/economy/indiaeu-fta-to-boost-textiles-gems-and-jewellery-leather-exports-11797428291024.html",
+          "source": "Mint",
+          "sourceUrl": "https://www.livemint.com/economy",
+          "publishedAt": "2026-12-17T18:24:55.9172825+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
+          "relativeAge": "Just now"
+        },
+        {
+          "id": "dt-story-97",
+          "title": "Indian banks face worst cash crunch in 21 months on tax outflows",
+          "summary": "Indian banks faced a liquidity deficit as tax payments by companies drained funds from accounts. The deficit reached 2.5 trillion rupees on December 16, according to Bloomberg Economics index data. Overnight borrowing costs rose above...",
+          "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/indian-banks-face-worst-cash-crunch-in-21-months-on-tax-outflows/articleshow/136816754.cms",
+          "source": "The Economic Times",
+          "sourceUrl": "https://economictimes.indiatimes.com/industry",
+          "publishedAt": "2026-12-17T15:25:15.0000000+05:30",
+          "publishedDisplay": "17 Dec 2026, 03:25 PM IST",
+          "relativeAge": "8h ago"
+        },
+        {
+          "id": "dt-story-98",
+          "title": "Amazon Leo reapplies for satcom approval in India, awaits govt nod",
+          "summary": "Amazon Leo is seeking approval to offer satellite internet in India after the government replaced its earlier telecom licensing regime. The company is also exploring partnerships for last-mile services",
+          "url": "https://www.livemint.com/industry/telecom/amazon-leo-reapplies-for-satcom-approval-in-india-starlink-telecom-11797512192178.html",
+          "source": "Mint",
+          "sourceUrl": "https://www.livemint.com/industry",
+          "publishedAt": "2026-12-17T18:24:56.1389835+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
           "relativeAge": "Just now"
         },
         {
           "id": "dt-story-99",
-          "title": "India’s MSMEs gain better US market access for labour-intensive goods, auto components",
-          "summary": "The India-US interim trade deal provides increased market access and preferential tariffs for India’s 97.4 MSMEs, a sector that contributes 31.1% of the country’s GDP and accounts for more than 50% of its exports.",
-          "url": "https://www.livemint.com/industry/manufacturing/india-us-trade-deal-how-msmes-stand-to-gain-from-lower-tariffs-11792393083789.html",
+          "title": "‘Why should projects suffer?’: NHAI projects stuck in Punjab over tree-felling row — What Supreme Court told the state",
+          "summary": "The SC bench asked the state government to identify panchayat or government land that can be handed over to the NHAI for planting trees in lieu of those to be felled for highway construction.",
+          "url": "https://www.livemint.com/industry/infrastructure/why-should-projects-suffer-nhai-projects-stuck-in-punjab-over-tree-felling-row-what-supreme-court-told-the-state-11797524446548.html",
           "source": "Mint",
           "sourceUrl": "https://www.livemint.com/industry",
-          "publishedAt": "2026-12-17T07:14:24.5656043+00:00",
-          "publishedDisplay": "17 Dec 2026, 12:44 PM IST",
+          "publishedAt": "2026-12-17T18:24:56.1378952+00:00",
+          "publishedDisplay": "17 Dec 2026, 11:54 PM IST",
           "relativeAge": "Just now"
         }
       ]
@@ -1287,43 +1287,48 @@ window.DWAITH_TIMES_EDITION = {
   "trustedSources": [
     {
       "name": "Mint",
-      "url": "https://www.livemint.com/industry",
-      "count": 41
+      "url": "https://www.livemint.com/economy",
+      "count": 40
     },
     {
       "name": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets",
-      "count": 19
-    },
-    {
-      "name": "ET BFSI",
-      "url": "https://bfsi.economictimes.indiatimes.com",
-      "count": 8
+      "url": "https://economictimes.indiatimes.com/industry",
+      "count": 16
     },
     {
       "name": "TechCrunch",
       "url": "https://techcrunch.com",
-      "count": 7
+      "count": 8
     },
     {
       "name": "RBI",
       "url": "https://www.rbi.org.in",
-      "count": 6
-    },
-    {
-      "name": "ET Government",
-      "url": "https://government.economictimes.indiatimes.com",
-      "count": 5
+      "count": 7
     },
     {
       "name": "ET CIO",
       "url": "https://cio.economictimes.indiatimes.com",
+      "count": 5
+    },
+    {
+      "name": "ET BFSI",
+      "url": "https://bfsi.economictimes.indiatimes.com",
+      "count": 5
+    },
+    {
+      "name": "ET Government",
+      "url": "https://government.economictimes.indiatimes.com",
+      "count": 4
+    },
+    {
+      "name": "SEBI",
+      "url": "https://www.sebi.gov.in",
       "count": 3
     },
     {
       "name": "Reuters",
       "url": "https://www.reuters.com",
-      "count": 2
+      "count": 3
     },
     {
       "name": "Business Standard",
@@ -1331,18 +1336,18 @@ window.DWAITH_TIMES_EDITION = {
       "count": 2
     },
     {
-      "name": "ET Infra",
-      "url": "https://infra.economictimes.indiatimes.com",
-      "count": 1
-    },
-    {
-      "name": "ET LegalWorld",
-      "url": "https://legal.economictimes.indiatimes.com",
-      "count": 1
-    },
-    {
       "name": "Inc42",
       "url": "https://inc42.com",
+      "count": 1
+    },
+    {
+      "name": "ET EnergyWorld",
+      "url": "https://energy.economictimes.indiatimes.com",
+      "count": 1
+    },
+    {
+      "name": "ET Manufacturing",
+      "url": "https://manufacturing.economictimes.indiatimes.com",
       "count": 1
     },
     {
@@ -1356,8 +1361,8 @@ window.DWAITH_TIMES_EDITION = {
       "count": 1
     },
     {
-      "name": "supplychain.economictimes.indiatimes.com",
-      "url": "https://supplychain.economictimes.indiatimes.com",
+      "name": "cfo.economictimes.indiatimes.com",
+      "url": "https://cfo.economictimes.indiatimes.com",
       "count": 1
     }
   ],
